@@ -1,1 +1,1 @@
-[아이디어 기획서](https://docs.google.com/document/d/1M_9dFc9jKmzPWdt3sJwAbjNUgSmHpKVtmU1HZ7zS1Fs/edit#heading=h.i4vrxkjkewwq)
+[팀 문서 드라이브 저장소](https://drive.google.com/drive/u/0/folders/1UfoT2pXoFGLhGB0LAWaoBHxI8mb5u7pn)
