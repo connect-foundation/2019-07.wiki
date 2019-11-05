@@ -1,1 +1,1 @@
-[네이버](https://www.naver.com)
+[데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/)
