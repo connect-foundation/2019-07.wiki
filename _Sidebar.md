@@ -1,1 +1,2 @@
-[데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/)
+[데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+[아이디어 기획서](https://docs.google.com/document/d/1M_9dFc9jKmzPWdt3sJwAbjNUgSmHpKVtmU1HZ7zS1Fs/edit#heading=h.i4vrxkjkewwq)
