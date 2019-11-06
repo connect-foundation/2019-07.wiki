@@ -23,3 +23,6 @@
 ## 팀 회의록
 피키포키는 이런 회의를 거치며 만들어지고 있습니다 😄
 [회의록 보기](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+## 그라운드 룰
+
