@@ -30,6 +30,18 @@ remote 저장소의 branch 구성은 다음과 같다
   - leecoders
   - ocy1011
 
+
+**diagram**
+
+```sh
+              master  →  ncloude (배포서버)
+                 ↑
+              develop
+    ↗↙     ↑↓       ↑↓     ↖↘
+co-op    co-op    co-op    co-op
+branch1  branch2  branch3  branch4
+```
+
 ### master
 
 LTS 버전을 저장하는 branch
@@ -85,14 +97,3 @@ local develop branch에서 remote develop branch에 Pull Request를 날린다.
 충돌이 났을 경우, 충돌이 난 인원끼리 모여 충돌 부분을 개선한다.
 
 공통적으로 사용 및 수정하는 파일의 경우는 PR을 주기적으로 날리고, merge할 수 있다.
-
-## diagram
-
-```sh
-              master  →  ncloude (배포서버)
-                 ↑
-              develop
-    ↗↙     ↑↓       ↑↓     ↖↘
-co-op    co-op    co-op    co-op
-branch1  branch2  branch3  branch4
-```
