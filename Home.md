@@ -29,3 +29,9 @@
 [그라운드 룰](https://github.com/connect-foundation/2019-07/wiki/ground-rule)
 
 프로젝트 진행동안 지켜야할 협업 규칙들 모음!🐶
+
+## 작업 목록
+
+[작업 목록](https://github.com/connect-foundation/2019-07/wiki/feature-list)
+
+프로젝트에서 진행해야 하는 작업 목록! 👾
