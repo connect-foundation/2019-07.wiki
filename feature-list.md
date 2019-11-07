@@ -2,11 +2,12 @@
 
 > 피키포키 프로젝트의 기능목록을 도출한 문서
 
-[backlog문서](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit?usp=sharing)
+[backlog 보기](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit?usp=sharing)
+: 각 기능을 대분류/중분류/소분류로 정리한 스프레드시트  (소요시간 포함)
 
-각 기능별로 정리해놓은 스프레드시트 (소요시간 포함)
+![image](https://user-images.githubusercontent.com/42017052/68383117-5fac3700-0198-11ea-8651-8ec71294efaf.png)
 
----
+<details><summary>상세 기능 자세히 보기</summary>
 
 ## 메인 페이지
 
@@ -390,3 +391,4 @@ function validateRoomNumber(input): boolean {
 #### 분석 탭 선택
 
 ### server 기능
+</details>
