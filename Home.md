@@ -1,7 +1,9 @@
 피키포키의 위키에 오신 것을 환영합니다!😊
 
 ## 기획서
-피키포키 [아이디어 기획서](https://github.com/connect-foundation/2019-07/wiki/아이디어-기획서)
+피키포키 [아이디어 기획서](https://github.com/connect-foundation/2019-07/wiki/아이디어-기획서)  
+피키포키 [화면 기획서](https://docs.google.com/presentation/d/1Knk3dpG67IdoBn6802rYVC8JrAl-6uh6gGUfsY6e0MA/edit#slide=id.g70ad3d6028_0_318)  
+피키포키 [feature list ver.spread sheet](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit#gid=0)
 
 ## 데일리 스크럼
 피키포키 개발자의 하루하루 난투 기록..입니다😤
@@ -34,4 +36,4 @@
 
 [작업 목록](https://github.com/connect-foundation/2019-07/wiki/feature-list)
 
-프로젝트에서 진행해야 하는 작업 목록! 👾
+프로젝트에서 진행해야 하는 feature list! 👾
