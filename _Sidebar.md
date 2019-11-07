@@ -7,4 +7,4 @@
   - [커밋 룰](https://github.com/connect-foundation/2019-07/wiki/commit-convention)
   - [코드 룰](https://github.com/connect-foundation/2019-07/wiki/code-convention)
   - [branch 사용 전략](https://github.com/connect-foundation/2019-07/wiki/branch-strategy)
-- [작업목록(작업중)](https://github.com/connect-foundation/2019-07/wiki/feature-list)
+- [작업목록](https://github.com/connect-foundation/2019-07/wiki/feature-list)
