@@ -1,7 +1,7 @@
 피키포키의 위키에 오신 것을 환영합니다!😊
 
 ## 기획서
-피키포키 [기획서](https://github.com/connect-foundation/2019-07/wiki/기획서)
+피키포키 [아이디어 기획서](https://github.com/connect-foundation/2019-07/wiki/아이디어-기획서)
 
 ## 데일리 스크럼
 피키포키 개발자의 하루하루 난투 기록..입니다😤
