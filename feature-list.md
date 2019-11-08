@@ -32,7 +32,7 @@
 
 닉네임 설정 페이지
 
-- 닉네임 설정
+- [닉네임 설정](https://github.com/connect-foundation/2019-07/wiki/feature-nickname-nickname)
 
 퀴즈 관리 (편집)
 
