@@ -26,7 +26,7 @@
 
 메인 페이지
 
-- 페이지 구성
+- [페이지 구성](https://github.com/connect-foundation/2019-07/wiki/feature-main-design)
 - 입장
 - 방 만들기 버튼
 
