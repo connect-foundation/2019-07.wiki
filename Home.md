@@ -32,7 +32,7 @@
 
 프로젝트 진행동안 지켜야할 협업 규칙들 모음!🐶
 
-## 작업 목록
+## feature list
 
 [작업 목록](https://github.com/connect-foundation/2019-07/wiki/feature-list)
 
