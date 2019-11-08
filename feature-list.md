@@ -28,7 +28,7 @@
 
 - [페이지 구성](https://github.com/connect-foundation/2019-07/wiki/feature-main-design)
 - [입장](https://github.com/connect-foundation/2019-07/wiki/feature-main-enter)
-- 방 만들기 버튼
+- [방 만들기 버튼](https://github.com/connect-foundation/2019-07/wiki/feature-main-new_room)
 
 닉네임 설정 페이지
 
