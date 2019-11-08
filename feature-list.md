@@ -2,8 +2,8 @@
 
 > 피키포키 프로젝트의 작업 목록을 도출한 문서
 
-[backlog 보기](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit?usp=sharing)
-: 각 기능을 대분류/중분류/소분류로 정리한 스프레드시트  (소요시간 포함)
+[backlog 자세히 보기](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit?usp=sharing)
+: 각 기능을 대분류/중분류/소분류로 정리한 스프레드시트 (소요시간 포함)
 
 전체 피처 리스트에는 대분류와 중분류로 구성된다.
 
