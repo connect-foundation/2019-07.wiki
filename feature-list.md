@@ -36,9 +36,9 @@
 
 퀴즈 관리 (편집)
 
-- N지선다 퀴즈 추가
-- 문제 설명, 내용 추가
-- 전체 퀴즈 등록
+- [N지선다 퀴즈 추가](https://github.com/connect-foundation/2019-07/wiki/feature-quiz_manage-add_question)
+- [문제 설명, 내용 추가](https://github.com/connect-foundation/2019-07/wiki/feature-quiz_manage-fill_question_information)
+- [전체 퀴즈 등록](https://github.com/connect-foundation/2019-07/wiki/feature-quiz_manage-submit_quiz_set)
 
 실시간 퀴즈 참여(참여자)
 
