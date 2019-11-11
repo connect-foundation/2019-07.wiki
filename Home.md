@@ -2,8 +2,8 @@
 
 ## 기획서
 피키포키 [아이디어 기획서](https://github.com/connect-foundation/2019-07/wiki/아이디어-기획서)  
-피키포키 [화면 기획서](https://docs.google.com/presentation/d/1Knk3dpG67IdoBn6802rYVC8JrAl-6uh6gGUfsY6e0MA/edit#slide=id.g70ad3d6028_0_318)  
-피키포키 [feature list ver.spread sheet](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit#gid=0)
+피키포키 [[화면 기획서 v1.0]](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit?usp=drive_web&ouid=105230592187754675763)  [[이전 버전 보기]](https://drive.google.com/drive/u/0/folders/1QEFWUs1YF1zihaidV32dVtPSE3uGPqpl)  
+피키포키 [feature list ver.spread sheet](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit#gid=1152185733)
 
 ## 데일리 스크럼
 피키포키 개발자의 하루하루 난투 기록..입니다😤
