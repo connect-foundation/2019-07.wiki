@@ -4,50 +4,6 @@
 
 모든 규칙은 서로를 배려하고 이해하기 위해 존재한다!
 
-<details><summary>커밋 방법이 헷갈릴 때 참고하세요!</summary>
-
-## 최초 
-1. origin repository를 fork해 local repository로 가져온다.
-2. local repository를 각자의 PC로 clone 한다.
-```bash
-git clone 'https://github.com/{my_git_id}/2019-07.git' --single-branch -b develop
-```
-
-## 개발 단계
-1. remote repository(connect's)와 local repository를 연동한다.
-```bash
-git remote add connect_repo 'https://github.com/connect-foundation/2019-07.git'
-```
-2. develop branch가 최신인지 확인한다.
-```bash
-git fetch connect_repo             # 만약 새로 받아지는 파일이 있다면 아래 명령어를 실행한다. 
-git checkout develop
-git merge connect_repo/develop     # 만약 여기서 충돌이 발생한다면, 충돌을 본인이 해결해야 한다. 
-```
-3. develop branch에서 기능을 개발할 feature branch를 생성한다.
-```bash
-git checkout develop
-git checkout -b feature/{something}    # branch가 없으면 생성하고 checkout 하는 옵션
-```
-4. feature branch에서 새로운 기능 개발을 시작한다.
-  > 주의사항: feature branch는 commit 작업만 하고, push는 하지 않는다.
-5. feature branch의 작업이 끝나면, local의 develop branch로 merge한다.
-  > merge에 대한 commit log를 남기기 위해, --commit 옵션을 준다.
-```bash
-git checkout develop
-git merge --commit feature/something
-git push origin develop
-```
-6. 작업한 feature branch를 삭제한다.
-```bash
-git branch -d feature/something
-```
-7. local에서 작업한 내용을 remote repository로 Pull Request를 날린다.
-> pull request를 보내기 이전에, **원격 저장소에서 변경된 사항은 없는지 필수로 확인**해야한다. 
-8. 1명 이상의 코드 리뷰를 받고, 그 주의 팀장에게 merge를 요청한다.
-</details>
-
-
 ## 기본
 
 [참고](https://hellowoori.tistory.com/56)
