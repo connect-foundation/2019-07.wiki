@@ -55,16 +55,17 @@ git branch -d feature/something
 
 ## Pull Request
 
-Pull Request를 위한 템플릿은 존재하지 않지만, 원활한 코드리뷰와 프로젝트 진행을 위해 아래 사항은 꼭 포함해주세요!
+Pull Request를 위한 템플릿은 존재하지 않지만,  
+원활한 코드리뷰와 프로젝트 진행을 위해 아래 사항은 꼭 포함해주세요!
 
-- 연관 Project
-- PR에 포함된 기능이 무엇인지
-- PR과 관련된 Issue는 무엇인지 (Hash 태그+Issue 번호를 달면 됨)
-  > 나중에 Issue만 보고 연관된 커밋들을 쉽게 보기 위함이니 팀장이 Merge시에 확인할 것
-- PR에 특이사항은 없는지
-  - Clean Code, Code Convention을 지키려했으나 그러지 못한 부분
-  - Pair Programming
-  - 기타 특이사항이라고 생각하는 부분
+1. 연관 Project
+1. PR에 포함된 기능이 무엇인지
+1. PR과 관련된 Issue는 무엇인지 (Hash 태그+Issue 번호를 달면 됨)  
+   > 나중에 Issue만 보고 연관된 커밋들을 쉽게 보기 위함이니 팀장이 Merge시 확인할 것
+1. PR에 특이사항은 없는지
+   - Clean Code, Code Convention을 지키려했으나 그러지 못한 부분
+   - Pair Programming
+   - 기타 특이사항이라고 생각하는 부분
 
 <details><summary>PR에 관련 Issue를 달면 이렇게 Issue에서 확인이 가능합니다 👍 </summary>
 
