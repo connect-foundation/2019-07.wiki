@@ -55,9 +55,10 @@ git branch -d feature/something
 
 ## Pull Request
 
-Pull Request를 위한 템플릿은 존재하지 않지만,  
-원활한 코드리뷰와 프로젝트 진행을 위해 아래 사항은 꼭 포함해주세요!
+Pull Request를 위한 템플릿은 없지만,  
+원활한 코드리뷰와 프로젝트 진행을 위해 PR에 아래 사항을 꼭 포함해주세요!
 
+1. PR 제목은 구현된 기능 사항에 대해 요약하여 적는다.
 1. 연관 Project
 1. PR에 포함된 기능이 무엇인지
 1. PR과 관련된 Issue는 무엇인지 (Hash 태그+Issue 번호를 달면 됨)  
