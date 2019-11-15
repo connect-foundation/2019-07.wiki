@@ -2,7 +2,7 @@
 
 프로젝트를 진행하면서 다른 팀과 공유할 만한 기술을 적는 문서
 
-<details><summary> our github flow </summary>
+<details><summary> our github flow - 조찬기 </summary>
 
 ## our github flow
 
