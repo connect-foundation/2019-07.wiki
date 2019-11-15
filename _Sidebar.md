@@ -5,6 +5,7 @@
 - [API 문서](https://github.com/connect-foundation/2019-07/wiki/API-docs)
 - [데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/Home/#데일리-스크럼)
 - [회의록](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [회고록](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [팀 그라운드 룰](https://github.com/connect-foundation/2019-07/wiki/ground-rule)
   - [생활 룰](https://github.com/connect-foundation/2019-07/wiki/living-rule)
   - [커밋 룰](https://github.com/connect-foundation/2019-07/wiki/commit-convention)
