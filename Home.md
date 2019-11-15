@@ -44,3 +44,7 @@
 ## feedback
 
 프로젝트에 관한 질문과 리뷰를 적는 문서!🤑 [feedback 보기](https://github.com/connect-foundation/2019-07/wiki/feedback)
+
+## 기술 공유
+
+공유할만한 기술을 적는 문서 👻 [기술 공유 문서 보기](https://github.com/connect-foundation/2019-07/wiki/sharing-tech)
