@@ -1,6 +1,7 @@
 ## Page
 - [Home](https://github.com/connect-foundation/2019-07/wiki/)
 - [아이디어 기획서](https://github.com/connect-foundation/2019-07/wiki/아이디어-기획서)
+- [feature list](https://github.com/connect-foundation/2019-07/wiki/feature-list)
 - [API 문서](https://github.com/connect-foundation/2019-07/wiki/API-docs)
 - [데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/Home/#데일리-스크럼)
 - [회의록](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -9,5 +10,4 @@
   - [커밋 룰](https://github.com/connect-foundation/2019-07/wiki/commit-convention)
   - [코드 룰](https://github.com/connect-foundation/2019-07/wiki/code-convention)
   - [branch 사용 전략](https://github.com/connect-foundation/2019-07/wiki/branch-strategy)
-- [feature list](https://github.com/connect-foundation/2019-07/wiki/feature-list)
 - [Feedback](https://github.com/connect-foundation/2019-07/wiki/feedback)
