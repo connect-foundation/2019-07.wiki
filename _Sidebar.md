@@ -11,3 +11,4 @@
   - [코드 룰](https://github.com/connect-foundation/2019-07/wiki/code-convention)
   - [branch 사용 전략](https://github.com/connect-foundation/2019-07/wiki/branch-strategy)
 - [Feedback](https://github.com/connect-foundation/2019-07/wiki/feedback)
+- [기술 공유 문서](https://github.com/connect-foundation/2019-07/wiki/sharing-tech)
