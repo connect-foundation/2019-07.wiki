@@ -10,3 +10,4 @@
   - [코드 룰](https://github.com/connect-foundation/2019-07/wiki/code-convention)
   - [branch 사용 전략](https://github.com/connect-foundation/2019-07/wiki/branch-strategy)
 - [feature list](https://github.com/connect-foundation/2019-07/wiki/feature-list)
+- [Feedback](https://github.com/connect-foundation/2019-07/wiki/feedback)
