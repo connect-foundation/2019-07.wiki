@@ -37,6 +37,9 @@
 ## 팀 회의록
 피키포키는 이런 회의를 거치며 만들어지고 있습니다 😄 [회의록 보기](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
+## 팀 회고록
+피키포키는 이런 회고를 거치며 피드백하고 있습니다 😄 [회고록 보기](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 ## 그라운드 룰
 
 프로젝트 진행동안 지켜야할 협업 규칙들 모음!🐶 [그라운드 룰 보기](https://github.com/connect-foundation/2019-07/wiki/ground-rule)
