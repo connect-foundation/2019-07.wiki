@@ -10,7 +10,7 @@
 
 ## feature list
 
-프로젝트에서 진행해야 하는 작업 목록! 👾 [feature list 보기](https://github.com/connect-foundation/2019-07/wiki/feature-list)
+개발해야 하는 기능들을 적어놓은 문서!😎 [feature list 보기](https://github.com/connect-foundation/2019-07/wiki/feature-list)  
 
 ## API Docs
 
@@ -40,10 +40,6 @@
 ## 그라운드 룰
 
 프로젝트 진행동안 지켜야할 협업 규칙들 모음!🐶 [그라운드 룰 보기](https://github.com/connect-foundation/2019-07/wiki/ground-rule)
-
-## feature list
-
-개발해야 하는 기능들을 적어놓은 문서!😎 [feature list 보기](https://github.com/connect-foundation/2019-07/wiki/feature-list)
 
 ## feedback
 
