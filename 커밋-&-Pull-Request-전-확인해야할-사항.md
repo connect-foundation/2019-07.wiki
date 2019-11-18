@@ -34,15 +34,13 @@ git checkout -b feature/{something}    # branch가 없으면 생성하고 checko
 4. feature branch에서 새로운 기능 개발을 시작한다.
   > 주의사항: feature branch는 commit 작업만 하고, push는 하지 않는다.
 5. feature branch의 작업이 끝나면, merge 전 remote 저장소에 변경사항이 없는지 확인한 뒤 local의 develop branch로 merge한다. 
-  > ~~merge에 대한 commit log를 남기기 위해, --commit 옵션을 준다.~~  
-<details><summary>CLI 방식에 이슈가 있어, 해결 방안을 찾기 전까지 되도록 GUI툴을 사용해 merge하도록 한다.</summary>
+  > merge에 대한 commit log를 남기기 위해, --no-ff 옵션을 준다.
 
 ```bash
 git checkout develop
-git merge --commit feature/something
+git merge --no-ff feature/something
 git push origin develop
 ```
-</details>
 
 6. 작업한 feature branch를 삭제한다.
 ```bash
