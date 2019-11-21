@@ -2,18 +2,16 @@
 <tr>
 <td>
 <a href="https://github.com/2ssue">
-  <img src="https://avatars3.githubusercontent.com/u/42017052?s=460&v=4" width="100px;" alt="sujeonglee"/>
+  <img src="https://avatars3.githubusercontent.com/u/42017052?s=460&v=4" width="180px;" alt="sujeonglee"/>
 </a>
 </td>
 <td>
-🌱<a href="https://github.com/2ssue"> @2ssue </a> GitHub에 방문해보세요<br>
-💻<a href="https://2ssue.github.io"> https://2ssue.github.io </a>소소하지만 저의 기록을 남기고 있습니다.<br>
+🌱<a href="https://github.com/2ssue"> @2ssue </a> GitHub에 등록된 다른 프로젝트도 확인해보세요 😃  <br>
+💻<a href="https://2ssue.github.io"> https://2ssue.github.io </a>소소하지만 정리하는 것을 좋아해 개발 블로그를 운영 하고 있어요 <br>
 📧 e2ssue@gmail.com
 </td>
 </tr>
 </table> 
-
-
 
 ---
 
@@ -35,18 +33,29 @@
 > 2주차에는 각자의 코드 스타일을 맞춰가기 위해 페어 프로그래밍으로 개발이 진행되었습니다.  
 > 짝코더 [오창영](https://github.com/ocy1011)님과 함께 페어 프로그래밍을 진행했어요!  
 > 
-> 저희 팀은 일주일마다 PM역할을 돌아가면서 맡기로 정했는데, 2주차 PM은 제가 맡게 되었습니다.  
-> GitHub 프로젝트를 통해 스프린트를 관리하고, GitHub의 다양한 기능들을 활용해보고자 노력해봤습니다. 
+> 저희 팀은 일주일마다 PM역할을 돌아가면서 맡기로 했는데, 첫 주차인 2주차 PM은 제가 맡게 되었습니다.  
+> GitHub 프로젝트를 통해 스프린트를 관리하고, GitHub의 다양한 기능들을 활용해 프로젝트를 최대한 시각화 해보기 위해 노력해봤습니다. 
 > 
-> #### 데모 시나리오
+> #### 2주차 데모 시나리오
 > 메인 페이지에서 방번호 및 닉네임 입력하고 들어가면, Host가 퀴즈 시작을 눌렀을 때 Player는 카운트 다운이 시작  
 > *특이사항: 소켓 통신 테스트 단계로, 모든 Player는 어떤 방 번호를 입력하든 하나의 방으로 들어온다.*
-- 2주차 **PM** (Project Manager, PR Merge Manager)담당
-  - [2주차 스프린트 프로젝트 보기](https://github.com/connect-foundation/2019-07/projects/1)
+- 2주차 **PM** (Project Manager, PR Merge Manager)담당 | [2주차 스프린트 프로젝트 보기](https://github.com/connect-foundation/2019-07/projects/1)
 - 2주차 회의록 작성
-- Host/Player의 퀴즈 대기실 페이지 구현
-- Host/Player간 소켓 통신 구현
+- 개발 사항 | 관련 이슈: [#3](https://github.com/connect-foundation/2019-07/issues/3) [#6](https://github.com/connect-foundation/2019-07/issues/6)
+  - Host/Player의 퀴즈 대기실 페이지 구현 
+  - Host/Player간 퀴즈 대기실 소켓 통신 구현
 
 ## 3주차
 > ### 2019.11/18 ~ 2019.11/22  
-> 3주차부터는 본격적인 개인 작업이 시작되었습니다. 
+> 3주차부터는 본격적인 개인 작업이 시작되었습니다.  
+> 2주차에 담당했었던 소켓 통신 작업을 확장해 기능을 업데이트 했고, 퀴즈 대기실 페이지를 접속하기 전, 관리자가 접속하게 될 페이지인 [방 상세 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_347)에 대한 풀스택 작업을 담당하게 되었습니다.  
+> 
+> #### 3주차 데모 시나리오
+> 로그인한 사용자만 방을 열 수 있고, Host가 방을 열면 6자리 코드가 생성된다. Player는 입장한 방에 맞게 연결되어 Host의 신호에 따라 퀴즈가 시작된다.  
+> Host가 열지 않은 방에 Player는 들어갈 수 없으며, 그에 따른 경고를 출력. 같은 방에 중복된 닉네임을 검사하고 경고를 출력한다.
+- 개발 사항 | 관련 이슈
+  - Host/Player 퀴즈 대기실 소켓 통신 기능 업데이트 | [#32](https://github.com/connect-foundation/2019-07/issues/32)
+    - 2주차에 구현했던 소켓 통신을 기반으로, Player가 입력한 방에 맞게 입장이 되도록 소켓 room을 구분지었습니다.
+  - 상세 방 페이지 프론트엔드 구현 담당 | [#35](https://github.com/connect-foundation/2019-07/issues/35) [#37](https://github.com/connect-foundation/2019-07/issues/37)
+    - 백엔드 작업은 데모 시나리오에 포함되지 않는 작업으로 이후 스프린트로 넘어가게 되었습니다. 
+  - 2주차 Host Page에 대한 사양 업데이트 반영 | [#3](https://github.com/connect-foundation/2019-07/issues/3)
