@@ -6,8 +6,8 @@
 </a>
 </td>
 <td>
-🌱<a href="https://github.com/2ssue"> @2ssue </a> GitHub에 등록된 다른 프로젝트도 확인해보세요 😃  <br>
-💻<a href="https://2ssue.github.io"> https://2ssue.github.io </a>소소하지만 정리하는 것을 좋아해 개발 블로그를 운영 하고 있어요 <br>
+🌱<a href="https://github.com/2ssue"> @2ssue </a> <br> GitHub에 등록된 다른 프로젝트도 확인해보세요 😃  <br>
+💻<a href="https://2ssue.github.io"> https://2ssue.github.io </a><br>소소하지만 정리하는 것을 좋아해 개발 블로그를 운영 하고 있어요 <br>
 📧 e2ssue@gmail.com
 </td>
 </tr>
