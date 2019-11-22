@@ -1,12 +1,15 @@
 # 제가 맡았던 기능들
 
-## 작성자 : 조찬기
-
 <a href="https://github.com/changicho">
-  <img src="https://avatars1.githubusercontent.com/u/38618187?s=460&v=4" width="100px;" alt="changicho"/>
+  <img src="https://avatars1.githubusercontent.com/u/38618187?s=460&v=4" width="300px;" alt="changicho" style="border-radius: 300px;"/>
 </a>
 
-[GitHub](https://github.com/changicho)
+<h3>changicho</h3>
+<h3> <a href="https://github.com/changicho">GitHub</a> ⚙ </h3>
+
+<br>
+
+---
 
 ## week1
 
@@ -17,6 +20,8 @@
    - commit convention 결정 및 문서 작성
    - git branch 전략 결정 및 가이드 작성
 
+[구글 드라이브 공유폴더 링크](https://drive.google.com/drive/u/0/folders/1yY5SjIvqt5uRE7dt05eKO9uGo2nBgqHD)
+
 팀의 규칙을 정하는 작업을 했습니다.
 
 commit convention의 경우 기존에 사용하던 Udacity의 가이드 라인을 변형해 제작했습니다.
@@ -25,9 +30,17 @@ commit convention의 경우 기존에 사용하던 Udacity의 가이드 라인�
 
 commit의 단위가 atomic 해야 코드리뷰 시 보기 편할 것이고, commit에 이유를 적는 습관을 들이면 왜 그렇게 코딩을 했는지 스스로 되집어보는 계기가 되기 때문입니다.
 
+<br>
+
+---
+
 ## week2
 
 > API 작성 양식을 정하고, 메인페이지 부분의 view와 API를 담당했습니다.
+
+<img src="https://user-images.githubusercontent.com/38618187/69394672-090a3580-0d20-11ea-8f6e-f53d832808e6.PNG" width="300px;">
+
+<img src="https://user-images.githubusercontent.com/38618187/69394684-132c3400-0d20-11ea-84e1-d6becf2f612e.PNG" width="300px;">
 
 ### front
 
@@ -46,11 +59,59 @@ commit의 단위가 atomic 해야 코드리뷰 시 보기 편할 것이고, comm
 
 API는 주석 정보를 제공했으며, 주석의 양식은 apidoc으로 통일했습니다.
 
+<details>
+
+```javascript
+/**
+ * @api {post} /room/checkRoomNumber 유효한 방인지 확인 요청
+ * @apiName checkRoomNumber
+ * @apiGroup room
+ *
+ * @apiParam {roomNumber} id 방의 고유한 6자리 번호.
+ *
+ * @apiSuccess {bool} isSuccess 방을 들어갈 수 있는지 여부
+ * @apiSuccess {bool} isError 정상 동작 되지 않는 이유
+ * @apiSuccess {string} message 오류가 발생한 경우, 오류 메시지
+ *
+ * @apiSuccessExample Success-Response:
+ *     HTTP/1.1 200 OK
+ *     {
+ *       isSuccess: true,
+ *     }
+ *
+ * @apiSuccessExample req.body에 인자 없음:
+ *     HTTP/1.1 200 OK
+ *     {
+ *       isError: true,
+ *       isSuccess: false,
+ *       message: 'req.body에 roomNumber가 없습니다.',
+ *     }
+ *
+ * @apiSuccessExample 열리지 않은 방에 접근하려고 함:
+ *     HTTP/1.1 200
+ *     {
+ *       isSuccess: false,
+ *       message: '존재하지 않는 방입니다. 방 번호를 다시 입력해주세요.',
+ *     }
+ */
+```
+
+</details>
+
 API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구현했습니다.
+
+<br>
+
+---
 
 ## week3
 
 > 네이버 oauth 로그인 기능을 담당했습니다.
+> 팀의 대문인 README 문서를 작성했습니다.
+
+<img src="https://user-images.githubusercontent.com/38618187/69397380-49ba7c80-0d29-11ea-9af6-711c104e0910.PNG" width="300px;">
+
+<img src="https://user-images.githubusercontent.com/38618187/69397384-5212b780-0d29-11ea-8c40-f0772fd983f1.PNG" width="300px;">
 
 ### front
 
@@ -60,3 +121,13 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 ### back
 
 1. 네이버 로그인 후 가져온 access_token으로 프로필 API를 호출하는 API 추가
+
+프로젝트의 대문 [README.md](https://github.com/connect-foundation/2019-07) 문서를 작성했습니다.
+
+네이버 아이디로 로그인 기능을 적용했습니다.
+
+로그인 후 받아온 access_token을 이용해 프로필 API에서 프로필 정보를 받아왔습니다.
+
+프로필 정보에서 필요한 부분은 JWT로 쿠키에 세팅하고, 로그인 완료 후 이동할 페이지로 redirect 시켰습니다.
+
+이미 로그인 되어 있으면 로그인 과정없이 넘어가도록 했습니다.
