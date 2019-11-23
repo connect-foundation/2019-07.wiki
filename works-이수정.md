@@ -6,16 +6,19 @@
 </a>
 </td>
 <td>
-🌱<a href="https://github.com/2ssue"> @2ssue </a> <br> GitHub에 등록된 다른 프로젝트도 확인해보세요 😃  <br>
-💻<a href="https://2ssue.github.io"> https://2ssue.github.io </a><br>소소하지만 정리하는 것을 좋아해 개발 블로그를 운영하고 있어요 <br>
-📧 e2ssue@gmail.com
+📌 제가 프로젝트에 남긴<a href="https://github.com/connect-foundation/2019-07/commits?author=2ssue"> commit</a>들 이에요<br>
+📌 제가 프로젝트에 남긴<a href="https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=+author%3A2ssue+"> issue와 pr</a>들 이에요 <br>
+💻 소소하지만 정리하는 것을 좋아해 <a href="https://2ssue.github.io">개발 블로그</a>를 운영하고 있어요<br>
+🌱<a href="https://github.com/2ssue"> @2ssue </a> GitHub에 등록된 다른 프로젝트도 확인해보세요 😃  <br>
+
+📧 e2ssue@gmail.com <br>
 </td>
 </tr>
 </table> 
 
 ---
 
-## 1주차
+## 🐱‍🏍1주차 
 > ### 2019.11/4 ~ 2019.11/8  
 > 1주차에는 팀의 룰 만들기, 아이디어 기획, 화면 기획 등이 이루어졌습니다.  
 > 작업 분배에 각자의 파트가 나뉘기보다는 대부분 함께 회의를 진행하고 의견을 맞춰가며 작업했습니다.  
@@ -28,7 +31,7 @@
 - 피그마를 통한 화면 기획 및 [화면 기획서 v1.0](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit?usp=drive_web&ouid=105230592187754675763) 작성 
 - 작업 내역 [backlog](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit?usp=sharing) 작성
 
-## 2주차
+## 🐱‍🏍2주차
 > ### 2019.11/11 ~ 2019.11/15  
 > 2주차에는 각자의 코드 스타일을 맞춰가기 위해 페어 프로그래밍으로 개발이 진행되었습니다.  
 > 짝코더 [오창영](https://github.com/ocy1011)님과 함께 [게임 대기실 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_441) 구현과 소켓 통신 구현 페어 프로그래밍을 진행했어요!  
@@ -45,7 +48,7 @@
   - Host/Player간 퀴즈 대기실 소켓 통신 구현
     - socket 통신을 구현하면서 고민한 내용들을 기록해봤어요 [게임 대기실 UseCase](https://docs.google.com/document/d/1R0ycomGIQNRNm48deBKyiGroYasYecPs1xRruEtM2Ls/edit)
 
-## 3주차
+## 🐱‍🏍3주차
 > ### 2019.11/18 ~ 2019.11/22  
 > 3주차부터는 본격적인 개인 작업이 시작되었습니다.  
 > 2주차에 담당했었던 소켓 통신 작업을 확장해 기능을 업데이트 했고, 퀴즈 대기실 페이지를 접속하기 전, 관리자가 접속하게 될 페이지인 [방 상세 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_347)에 대한 풀스택 작업을 담당하게 되었습니다.  
