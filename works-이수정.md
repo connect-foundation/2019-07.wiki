@@ -8,7 +8,7 @@
 </td>
 <td>
 📌 제가 프로젝트에 남긴<a href="https://github.com/connect-foundation/2019-07/commits?author=2ssue"> commit</a>들 이에요<br>
-📌 제가 프로젝트에서 맡은<a href="https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue"> issue와 pr</a>들 이에요 <br>
+📌 제가 프로젝트에서 맡은<a href="https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue"> issue와 pr</a>들이에요 <br> <br>
 💻 소소하지만 정리하는 것을 좋아해 <a href="https://2ssue.github.io">블로그</a>를 운영하고 있어요<br>
 🌱<a href="https://github.com/2ssue"> @2ssue </a> GitHub에 등록된 다른 프로젝트도 확인해보세요 😃  <br>
 
