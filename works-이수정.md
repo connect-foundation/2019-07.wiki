@@ -31,10 +31,9 @@
 ## 2주차
 > ### 2019.11/11 ~ 2019.11/15  
 > 2주차에는 각자의 코드 스타일을 맞춰가기 위해 페어 프로그래밍으로 개발이 진행되었습니다.  
-> 짝코더 [오창영](https://github.com/ocy1011)님과 함께 페어 프로그래밍을 진행했어요!  
+> 짝코더 [오창영](https://github.com/ocy1011)님과 함께 [게임 대기실 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_441) 구현과 소켓 통신 구현 페어 프로그래밍을 진행했어요!  
 > 
-> 저희 팀은 일주일마다 PM역할을 돌아가면서 맡기로 했는데, 첫 주차인 2주차 PM은 제가 맡게 되었습니다.  
-> GitHub 프로젝트를 통해 스프린트를 관리하고, GitHub의 다양한 기능들을 활용해 프로젝트를 최대한 시각화 해보기 위해 노력해봤습니다. 
+> 저희 팀은 일주일마다 PM역할을 돌아가면서 맡기로 했는데, 첫 주차인 2주차 PM은 제가 맡게 되었습니다. GitHub 프로젝트를 통해 스프린트를 관리하고, GitHub의 다양한 기능들을 활용해 프로젝트를 최대한 시각화 해보기 위해 노력해봤습니다. 
 > 
 > #### 2주차 데모 시나리오
 > 메인 페이지에서 방번호 및 닉네임 입력하고 들어가면, Host가 퀴즈 시작을 눌렀을 때 Player는 카운트 다운이 시작  
@@ -44,6 +43,7 @@
 - 개발 사항 | 관련 이슈: [#3](https://github.com/connect-foundation/2019-07/issues/3) [#6](https://github.com/connect-foundation/2019-07/issues/6)
   - Host/Player의 퀴즈 대기실 페이지 구현 
   - Host/Player간 퀴즈 대기실 소켓 통신 구현
+    - socket 통신을 구현하면서 고민한 내용들을 기록해봤어요 [게임 대기실 UseCase](https://docs.google.com/document/d/1R0ycomGIQNRNm48deBKyiGroYasYecPs1xRruEtM2Ls/edit)
 
 ## 3주차
 > ### 2019.11/18 ~ 2019.11/22  
@@ -56,6 +56,5 @@
 - 개발 사항 | 관련 이슈
   - Host/Player 퀴즈 대기실 소켓 통신 기능 업데이트 | [#32](https://github.com/connect-foundation/2019-07/issues/32)
     - 2주차에 구현했던 소켓 통신을 기반으로, Player가 입력한 방에 맞게 입장이 되도록 소켓 room을 구분지었습니다.
-  - 상세 방 페이지 프론트엔드 구현 담당 | [#35](https://github.com/connect-foundation/2019-07/issues/35) [#37](https://github.com/connect-foundation/2019-07/issues/37)
-    - 백엔드 작업은 데모 시나리오에 포함되지 않는 작업으로 이후 스프린트로 넘어가게 되었습니다. 
+  - 상세 방 페이지 프론트엔드 구현 담당 | [#35](https://github.com/connect-foundation/2019-07/issues/35)
   - 2주차 Host Page에 대한 사양 업데이트 반영 | [#3](https://github.com/connect-foundation/2019-07/issues/3)
