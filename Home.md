@@ -37,6 +37,8 @@
 
 [3주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
+[4주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 ## 팀 회의록
 피키포키는 이런 회의를 거치며 만들어지고 있습니다 😄 [회의록 보기](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
