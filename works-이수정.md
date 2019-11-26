@@ -73,4 +73,4 @@
 - 개발 사항 | 관련 이슈
   - Host 퀴즈 진행 페이지 풀스택 개발 | [#76](https://github.com/connect-foundation/2019-07/issues/76)
   - API HTTP 규격 변경 [#73](https://github.com/connect-foundation/2019-07/issues/73)
-  - 상세 방 페이지 퀴즈 탭 프론트엔드 개발 
+  - 상세 방 페이지 퀴즈 탭 프론트엔드 개발 | [#79](https://github.com/connect-foundation/2019-07/issues/79)
