@@ -1,10 +1,4 @@
-# 기술 공유 문서
-
-프로젝트를 진행하면서 다른 팀과 공유할 만한 기술을 적는 문서
-
-<details><summary> <h3>our github flow - 조찬기</h3> </summary>
-
-## our github flow
+## our github flow (조찬기)
 
 기존의 git flow의 branch 구성은 다음과 같다
 
@@ -43,7 +37,3 @@
 3. 각자 connect_repo의 develop을 주기적으로 pull 해온다.
 
 이렇게 하면 PR 잔디도 찍히고 좋네!
-
-</details>
-
-### [CSS 3D - 오창영](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-CSS-3D)
