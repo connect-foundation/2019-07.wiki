@@ -1,24 +1,22 @@
-# [피키포키 배포 주소](http://45.119.145.141:3000/)
-![small_logo](https://user-images.githubusercontent.com/42017052/68670479-610ea280-0590-11ea-9b01-b3e6c301bcd4.png)  
+[![small_logo](https://user-images.githubusercontent.com/42017052/68670479-610ea280-0590-11ea-9b01-b3e6c301bcd4.png)](http://45.119.145.141:3000/)
 
 피키포키의 위키에 오신 것을 환영합니다!😊  
+이미지를 누르시면 배포 페이지로 이동합니다.
 
-## 기획서
+## 기획 및 기능
 피키포키 [아이디어 기획서](https://github.com/connect-foundation/2019-07/wiki/아이디어-기획서)  
 피키포키 [[화면 기획서 v1.0]](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit?usp=drive_web&ouid=105230592187754675763)  [[이전 버전 보기]](https://drive.google.com/drive/u/0/folders/1QEFWUs1YF1zihaidV32dVtPSE3uGPqpl)  
 피키포키 [feature list ver.spread sheet](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit#gid=1152185733)
 
-## feature list
-
-개발해야 하는 기능들을 적어놓은 문서!😎 [feature list 보기](https://github.com/connect-foundation/2019-07/wiki/feature-list)  
-
-## API Docs
-
-프로젝트에서 사용하는 API와 관련된 문서 [API 문서 보기](https://github.com/connect-foundation/2019-07/wiki/API-docs)
+## 기술 공유
+프로젝트를 진행하며 공유하고 싶은 내용들👻
+- [우리의 gitflow](https://github.com/connect-foundation/2019-07/wiki/our-github-flow)
+- [CSS-3D](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-CSS-3D)
+- [express-validator로 간단하게 유효성 검사하기](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator)
 
 ## 데일리 스크럼
 피키포키 개발자의 하루하루 난투 기록..입니다😤
-<details><summary>데일리 스크럼 규칙 보기</summary>  
+<details><summary>데일리 스크럼 규칙 및 스크럼 보기</summary>  
 
 ### 부캠 규칙
 - 스크럼은 **최대 15분을 넘기지 않도록** 하고, 매일 10:30까지 프로젝트 저장소의 Wiki에 작성한다.  
@@ -29,7 +27,6 @@
 ### 팀 규칙
 - 원활한 팀 활동을 위해 **오늘의 컨디션**과 **전날 야근 로그😇**를 함께 기록한다.
 - 1주차는 개별 활동이 적기 때문에 전체 활동 로그로 남긴다.
-</details>
 
 [1주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 
@@ -38,6 +35,7 @@
 [3주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 [4주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+</details>
 
 ## 팀 회의록
 피키포키는 이런 회의를 거치며 만들어지고 있습니다 😄 [회의록 보기](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -52,7 +50,3 @@
 ## feedback
 
 프로젝트에 관한 질문과 리뷰를 적는 문서!🤑 [feedback 보기](https://github.com/connect-foundation/2019-07/wiki/feedback)
-
-## 기술 공유
-
-공유할만한 기술을 적는 문서 👻 [기술 공유 문서 보기](https://github.com/connect-foundation/2019-07/wiki/sharing-tech)
