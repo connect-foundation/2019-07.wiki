@@ -20,6 +20,13 @@
 피키포키 개발자의 하루하루 난투 기록..입니다😤
 <details><summary>데일리 스크럼 규칙 및 스크럼 보기</summary>  
 
+[1주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+
+[2주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+[3주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+[4주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 #### 부캠 규칙
 - 스크럼은 **최대 15분을 넘기지 않도록** 하고, 매일 10:30까지 프로젝트 저장소의 Wiki에 작성한다.  
 - 스크럼에 참여하기 전 나의 **어제 한 일, 오늘 할 일, 이슈를 정리**한다.  
@@ -29,14 +36,6 @@
 #### 팀 규칙
 - 원활한 팀 활동을 위해 **오늘의 컨디션**과 **전날 야근 로그😇**를 함께 기록한다.
 - 1주차는 개별 활동이 적기 때문에 전체 활동 로그로 남긴다.
-
-[1주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-
-[2주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-[3주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-[4주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 ### 팀 회의록
