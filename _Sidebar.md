@@ -14,7 +14,10 @@
   - [회고록](https://github.com/connect-foundation/2019-07/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D)
   - [Feedback](https://github.com/connect-foundation/2019-07/wiki/feedback)
 - 기술 공유
-  - [기술 공유 문서](https://github.com/connect-foundation/2019-07/wiki/sharing-tech)
+  - [커밋과 PR](https://github.com/connect-foundation/2019-07/wiki/%EC%BB%A4%EB%B0%8B-&-Pull-Request-%EC%A0%84-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC%ED%95%A0-%EC%82%AC%ED%95%AD)
+  - [CSS-3D](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-CSS-3D)
+  - [우리의 gitflow](https://github.com/connect-foundation/2019-07/wiki/sharing-tech)
+  - [유효성 검사? express-validator!](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator)
 - 팀 규칙
   - [생활 룰](https://github.com/connect-foundation/2019-07/wiki/living-rule)
   - [커밋 룰](https://github.com/connect-foundation/2019-07/wiki/commit-convention)
