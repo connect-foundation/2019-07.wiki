@@ -5,7 +5,7 @@
   - [feature list](https://github.com/connect-foundation/2019-07/wiki/feature-list)
 - 스프린트 기록
   - 데일리 스크럼
-    - [템플릿]()
+    - [템플릿](https://docs.google.com/document/d/1cXH2v8xGg-k8FPuAP0sm7LQqzpwiDvmcOl-uZAR3d1o/)
     - [1주차](https://github.com/connect-foundation/2019-07/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
     - [2주차](https://github.com/connect-foundation/2019-07/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
     - [3주차](https://github.com/connect-foundation/2019-07/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
