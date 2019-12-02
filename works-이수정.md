@@ -67,10 +67,12 @@
 ## 🐱‍🏍4주차
 > ### 2019.11/25 ~ 2019.11/29  
 > 
+> 4주차에도 지난 주차에 담당했던 소켓의 기능 업데이트 및 [퀴즈 진행 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_457) 구현을 맡아 이번에는 실시간으로 Host와 Player의 퀴즈 진행이 가능하도록 개발하였으며, 기존에 개발되어있던 api의 규격을 POST에서 GET 형태로 변경하는 리팩토링 작업을 맡아 진행하였습니다. 
+>
 > #### 4주차 데모 시나리오
 > Host가 방 리스트 페이지에서 방을 선택하면 방 선택화면으로 이동하고, 퀴즈 대기실에서 퀴즈를 시작하면 방에 저장된 퀴즈가 시작된다. 각 퀴즈의 끝에는 문제의 결과를 출력하고, Host가 다음 퀴즈 버튼을 누르면 다음 퀴즈가 시작된다. 모든 퀴즈가 종료되면 최종 스코어 보드를 출력한다.
 
+- [express-validator](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator) 기술 공유 문서 작성
 - 개발 사항 | 관련 이슈
   - Host 퀴즈 진행 페이지 풀스택 개발 | [#76](https://github.com/connect-foundation/2019-07/issues/76)
   - API HTTP 규격 변경 [#73](https://github.com/connect-foundation/2019-07/issues/73)
-  - 상세 방 페이지 퀴즈 탭 프론트엔드 개발 | [#79](https://github.com/connect-foundation/2019-07/issues/79)
