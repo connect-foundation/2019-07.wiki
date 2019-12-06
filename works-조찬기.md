@@ -131,3 +131,38 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 프로필 정보에서 필요한 부분은 JWT로 쿠키에 세팅하고, 로그인 완료 후 이동할 페이지로 redirect 시켰습니다.
 
 이미 로그인 되어 있으면 로그인 과정없이 넘어가도록 했습니다.
+
+
+## week4 & week5
+
+> player 게임 진행 페이지를 제작했습니다. (week4 & week5)
+> 게임 진행 관련 API들을 제작했습니다. (week4 & week5)
+> dbManager 객체를 구성하고 제작했습니다. (week5)
+> 데이터베이스 서버 관리 & 게임 관련 정보 C,R (week5)
+> 404와 missing property에 대한 에러 처리를 했습니다. (week5)
+
+<img src="https://user-images.githubusercontent.com/38618187/70302820-5a96e200-1841-11ea-83fd-fe861a3a5193.PNG" width="300px;">
+<img src="https://user-images.githubusercontent.com/38618187/70302824-5c60a580-1841-11ea-91a5-5b876d1cdd84.PNG" width="300px;">
+<img src="https://user-images.githubusercontent.com/38618187/70302827-5cf93c00-1841-11ea-8c8e-d0c318c788af.PNG" width="300px;">
+<img src="https://user-images.githubusercontent.com/38618187/70302831-5e2a6900-1841-11ea-8fcc-acf413d87e58.PNG" width="300px;">
+<img src="https://user-images.githubusercontent.com/38618187/70302833-5f5b9600-1841-11ea-8abd-985ec09f186f.PNG" width="300px;">
+
+### front
+
+1. player 게임 진행 페이지 (대기, 퀴즈 진행, 퀴즈에서 정답 선택, 정답 확인, 결과)
+
+### back
+
+1. 데이터베이스 서버 생성 및 관리
+2. 데이터베이스 접근을 관리하고 쿼리를 실행시키는 dbManager 생성
+3. 퀴즈 진행 API 제작
+	- player들의 선택한 항목의 수를 count 하는 API
+	- player 각각의 선택에 대한 정답을 확인해주고 정답을 갱신하는 API
+
+### infra
+
+모놀리식 구조를 3 계층 아키텍처로 변경.
+
+### refactoring
+
+하드코딩 되어 있는 부분 constant로 뺄 수 있도록 관리
