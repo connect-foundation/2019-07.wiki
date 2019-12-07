@@ -84,6 +84,7 @@
 > </details>
 - 2주차 **PM** (Project Manager, PR Merge Manager)담당 | [2주차 스프린트 프로젝트 보기](https://github.com/connect-foundation/2019-07/projects/1)
 - 2주차 회의록 작성
+- [커밋 & Pull Request 전 확인해야할 사항](https://github.com/connect-foundation/2019-07/wiki/%EC%BB%A4%EB%B0%8B-&-Pull-Request-%EC%A0%84-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC%ED%95%A0-%EC%82%AC%ED%95%AD) 공유 문서 작성
 - 개발 사항 | 관련 이슈: [#3](https://github.com/connect-foundation/2019-07/issues/3) [#6](https://github.com/connect-foundation/2019-07/issues/6)
   - Host/Player의 퀴즈 대기실 페이지 구현 
   - Host/Player간 퀴즈 대기실 소켓 통신 구현
