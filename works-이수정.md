@@ -34,7 +34,7 @@
   - 방 선택 페이지 백엔드 구현 [#34](https://github.com/connect-foundation/2019-07/issues/34)
   - 방 상세 페이지 백엔드 구현 [#37](https://github.com/connect-foundation/2019-07/issues/37) 
   - Host 퀴즈 진행 페이지 리팩토링 및 기능 추가 [#136](https://github.com/connect-foundation/2019-07/issues/136)
-  - Modal 컴포넌트 구현 [#33](https://github.com/connect-foundation/2019-07/issues/33) [#107](https://github.com/connect-foundation/2019-07/issues/107) 
+  - Modal 컴포넌트 구현 [#107](https://github.com/connect-foundation/2019-07/issues/107) 
   - FlexibleInput 추가 기능 구현 [#58](https://github.com/connect-foundation/2019-07/issues/58)
   - 기타 버그 수정
     - 404 페이지가 로그인 시 출력되는 버그 [#135](https://github.com/connect-foundation/2019-07/issues/135)
