@@ -20,6 +20,75 @@
 ---
 
 # 이수정 in Pickyforky
+## 🐱‍🏍5주차
+> ### 2019.12/02 ~ 2019.12/06  
+> 
+> 이번 5주차엔 다시 PM 역할을 맡았습니다. 이번에 가장 신경썼던 부분은 issue들의 관리였습니다. 프로젝트 내에 중복된 내용이 담기거나, 이미 끝났지만 닫혀있지 않은 issue 등이 많아 작업량을 파악하기 쉽지 않았습니다. 그래서 이번에는 개발되지 않은 기능은 무엇인지 파악하고, 끝난 기능은 무엇인지 파악하기 위해 issue 관리에 노력했습니다. 
+> 
+> 5주차에는 그동안 구현한 기능들의 원활한 동작을 위해 방 상세 페이지와 방 선택 페이지를 백엔드와 연동하고, 공용 컴포넌트들의 버그 수정 및 도입을 맡아 진행했습니다.
+> 작업이 예상보다 빨리 끝나게 되어, 발견되었던 버그들과 지난 주차에 개발했던 Host 퀴즈 진행 페이지의 결과 페이지 연동을 맡아 추가 개발하였습니다. 
+
+- 5주차 **PM** (Project Manager, PR Merge Manager)담당 | [5주차 스프린트 프로젝트 보기](https://github.com/connect-foundation/2019-07/projects/4)
+- 5주차 README 작성 [#144](https://github.com/connect-foundation/2019-07/pull/144)
+- 개발 사항 | 관련 이슈
+  - 방 선택 페이지 백엔드 구현 [#34](https://github.com/connect-foundation/2019-07/issues/34)
+  - 방 상세 페이지 백엔드 구현 [#37](https://github.com/connect-foundation/2019-07/issues/37) 
+  - Host 퀴즈 진행 페이지 리팩토링 및 기능 추가 [#136](https://github.com/connect-foundation/2019-07/issues/136)
+  - Modal 컴포넌트 구현 [#33](https://github.com/connect-foundation/2019-07/issues/33) [#107](https://github.com/connect-foundation/2019-07/issues/107) 
+  - FlexibleInput 추가 기능 구현 [#58](https://github.com/connect-foundation/2019-07/issues/58)
+  - 기타 버그 수정
+    - 404 페이지가 로그인 시 출력되는 버그 [#135](https://github.com/connect-foundation/2019-07/issues/135)
+    - Player가 새로고침, 나가기 시에는 leavePlayer가 동작하지 않는 현상 [#70](https://github.com/connect-foundation/2019-07/issues/70)
+    - 게임이 끝났을 때, Player 페이지가 메인으로 돌아가지 않는 현상 [#137](https://github.com/connect-foundation/2019-07/issues/137)
+
+## 🐱‍🏍4주차
+> ### 2019.11/25 ~ 2019.11/29  
+> 
+> 4주차에도 지난 주차에 담당했던 소켓의 기능 업데이트 및 [퀴즈 진행 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_457) 구현을 맡아 이번에는 실시간으로 Host와 Player의 퀴즈 진행이 가능하도록 개발하였으며, 기존에 개발되어있던 api 메소드 형태를 POST에서 GET 형태로 변경하는 리팩토링 작업을 맡아 진행하였습니다. 
+> <details><summary>4주차 데모 시나리오</summary>
+>
+> Host가 방 리스트 페이지에서 방을 선택하면 방 선택화면으로 이동하고, 퀴즈 대기실에서 퀴즈를 시작하면 방에 저장된 퀴즈가 시작된다. 각 퀴즈의 끝에는 문제의 결과를 출력하고, Host가 다음 퀴즈 버튼을 누르면 다음 퀴즈가 시작된다. 모든 퀴즈가 종료되면 최종 스코어 보드를 출력한다.
+> </details>
+- [express-validator](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator) 기술 공유 문서 작성
+- 개발 사항 | 관련 이슈
+  - Host 퀴즈 진행 페이지 풀스택 개발 | [#76](https://github.com/connect-foundation/2019-07/issues/76)
+  - API HTTP Request Method 변경 [#73](https://github.com/connect-foundation/2019-07/issues/73)
+
+## 🐱‍🏍3주차
+> ### 2019.11/18 ~ 2019.11/22  
+> 3주차부터는 본격적인 개인 작업이 시작되었습니다.  
+> 2주차에 담당했었던 소켓 통신 작업을 확장해 기능을 업데이트 했고, 퀴즈 대기실 페이지를 접속하기 전, 관리자가 접속하게 될 페이지인 [방 상세 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_347)에 대한 프론트엔드 작업을 담당하게 되었습니다.  
+> 
+> <details><summary>3주차 데모 시나리오</summary>
+>
+> 로그인한 사용자만 방을 열 수 있고, Host가 방을 열면 6자리 코드가 생성된다. Player는 입장한 방에 맞게 연결되어 Host의 신호에 따라 퀴즈가 시작된다.  
+> Host가 열지 않은 방에 Player는 들어갈 수 없으며, 그에 따른 경고를 출력. 같은 방에 중복된 닉네임을 검사하고 경고를 출력한다.
+> </details>
+- 개발 사항 | 관련 이슈
+  - Host/Player 퀴즈 대기실 소켓 통신 기능 업데이트 | [#32](https://github.com/connect-foundation/2019-07/issues/32)
+    - 2주차에 구현했던 소켓 통신을 기반으로, Player가 입력한 방에 맞게 입장이 되도록 소켓 room을 구분지었습니다.
+  - 상세 방 페이지 프론트엔드 구현 담당 | [#35](https://github.com/connect-foundation/2019-07/issues/35)
+  - 2주차 Host Page에 대한 사양 업데이트 반영 | [#3](https://github.com/connect-foundation/2019-07/issues/3)
+
+## 🐱‍🏍2주차
+> ### 2019.11/11 ~ 2019.11/15  
+> 2주차에는 각자의 코드 스타일을 맞춰가기 위해 페어 프로그래밍으로 개발이 진행되었습니다.  
+> 짝코더 [오창영](https://github.com/ocy1011)님과 함께 [게임 대기실 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_441) 구현과 소켓 통신 구현 페어 프로그래밍을 진행했어요!  
+> 
+> 저희 팀은 일주일마다 PM역할을 돌아가면서 맡기로 했는데, 첫 주차인 2주차 PM은 제가 맡게 되었습니다. GitHub 프로젝트를 통해 스프린트를 관리하고, GitHub의 다양한 기능들을 활용해 프로젝트를 최대한 시각화 해보기 위해 노력해봤습니다. 
+> 
+> <details><summary>2주차 데모 시나리오</summary>
+>
+> 메인 페이지에서 방번호 및 닉네임 입력하고 들어가면, Host가 퀴즈 시작을 눌렀을 때 Player는 카운트 다운이 시작  
+> *특이사항: 소켓 통신 테스트 단계로, 모든 Player는 어떤 방 번호를 입력하든 하나의 방으로 들어온다.*
+> </details>
+- 2주차 **PM** (Project Manager, PR Merge Manager)담당 | [2주차 스프린트 프로젝트 보기](https://github.com/connect-foundation/2019-07/projects/1)
+- 2주차 회의록 작성
+- 개발 사항 | 관련 이슈: [#3](https://github.com/connect-foundation/2019-07/issues/3) [#6](https://github.com/connect-foundation/2019-07/issues/6)
+  - Host/Player의 퀴즈 대기실 페이지 구현 
+  - Host/Player간 퀴즈 대기실 소켓 통신 구현
+    - socket 통신을 구현하면서 고민한 내용들을 기록해봤어요 [게임 대기실 UseCase](https://docs.google.com/document/d/1R0ycomGIQNRNm48deBKyiGroYasYecPs1xRruEtM2Ls/edit)
+
 ## 🐱‍🏍1주차 
 > ### 2019.11/4 ~ 2019.11/8  
 > 1주차에는 팀의 룰 만들기, 아이디어 기획, 화면 기획 등이 이루어졌습니다.  
@@ -33,46 +102,5 @@
 - 피그마를 통한 화면 기획 및 [화면 기획서 v1.0](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit?usp=drive_web&ouid=105230592187754675763) 작성 
 - 작업 내역 [backlog](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit?usp=sharing) 작성
 
-## 🐱‍🏍2주차
-> ### 2019.11/11 ~ 2019.11/15  
-> 2주차에는 각자의 코드 스타일을 맞춰가기 위해 페어 프로그래밍으로 개발이 진행되었습니다.  
-> 짝코더 [오창영](https://github.com/ocy1011)님과 함께 [게임 대기실 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_441) 구현과 소켓 통신 구현 페어 프로그래밍을 진행했어요!  
-> 
-> 저희 팀은 일주일마다 PM역할을 돌아가면서 맡기로 했는데, 첫 주차인 2주차 PM은 제가 맡게 되었습니다. GitHub 프로젝트를 통해 스프린트를 관리하고, GitHub의 다양한 기능들을 활용해 프로젝트를 최대한 시각화 해보기 위해 노력해봤습니다. 
-> 
-> #### 2주차 데모 시나리오
-> 메인 페이지에서 방번호 및 닉네임 입력하고 들어가면, Host가 퀴즈 시작을 눌렀을 때 Player는 카운트 다운이 시작  
-> *특이사항: 소켓 통신 테스트 단계로, 모든 Player는 어떤 방 번호를 입력하든 하나의 방으로 들어온다.*
-- 2주차 **PM** (Project Manager, PR Merge Manager)담당 | [2주차 스프린트 프로젝트 보기](https://github.com/connect-foundation/2019-07/projects/1)
-- 2주차 회의록 작성
-- 개발 사항 | 관련 이슈: [#3](https://github.com/connect-foundation/2019-07/issues/3) [#6](https://github.com/connect-foundation/2019-07/issues/6)
-  - Host/Player의 퀴즈 대기실 페이지 구현 
-  - Host/Player간 퀴즈 대기실 소켓 통신 구현
-    - socket 통신을 구현하면서 고민한 내용들을 기록해봤어요 [게임 대기실 UseCase](https://docs.google.com/document/d/1R0ycomGIQNRNm48deBKyiGroYasYecPs1xRruEtM2Ls/edit)
 
-## 🐱‍🏍3주차
-> ### 2019.11/18 ~ 2019.11/22  
-> 3주차부터는 본격적인 개인 작업이 시작되었습니다.  
-> 2주차에 담당했었던 소켓 통신 작업을 확장해 기능을 업데이트 했고, 퀴즈 대기실 페이지를 접속하기 전, 관리자가 접속하게 될 페이지인 [방 상세 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_347)에 대한 프론트엔드 작업을 담당하게 되었습니다.  
-> 
-> #### 3주차 데모 시나리오
-> 로그인한 사용자만 방을 열 수 있고, Host가 방을 열면 6자리 코드가 생성된다. Player는 입장한 방에 맞게 연결되어 Host의 신호에 따라 퀴즈가 시작된다.  
-> Host가 열지 않은 방에 Player는 들어갈 수 없으며, 그에 따른 경고를 출력. 같은 방에 중복된 닉네임을 검사하고 경고를 출력한다.
-- 개발 사항 | 관련 이슈
-  - Host/Player 퀴즈 대기실 소켓 통신 기능 업데이트 | [#32](https://github.com/connect-foundation/2019-07/issues/32)
-    - 2주차에 구현했던 소켓 통신을 기반으로, Player가 입력한 방에 맞게 입장이 되도록 소켓 room을 구분지었습니다.
-  - 상세 방 페이지 프론트엔드 구현 담당 | [#35](https://github.com/connect-foundation/2019-07/issues/35)
-  - 2주차 Host Page에 대한 사양 업데이트 반영 | [#3](https://github.com/connect-foundation/2019-07/issues/3)
 
-## 🐱‍🏍4주차
-> ### 2019.11/25 ~ 2019.11/29  
-> 
-> 4주차에도 지난 주차에 담당했던 소켓의 기능 업데이트 및 [퀴즈 진행 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_457) 구현을 맡아 이번에는 실시간으로 Host와 Player의 퀴즈 진행이 가능하도록 개발하였으며, 기존에 개발되어있던 api의 규격을 POST에서 GET 형태로 변경하는 리팩토링 작업을 맡아 진행하였습니다. 
->
-> #### 4주차 데모 시나리오
-> Host가 방 리스트 페이지에서 방을 선택하면 방 선택화면으로 이동하고, 퀴즈 대기실에서 퀴즈를 시작하면 방에 저장된 퀴즈가 시작된다. 각 퀴즈의 끝에는 문제의 결과를 출력하고, Host가 다음 퀴즈 버튼을 누르면 다음 퀴즈가 시작된다. 모든 퀴즈가 종료되면 최종 스코어 보드를 출력한다.
-
-- [express-validator](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator) 기술 공유 문서 작성
-- 개발 사항 | 관련 이슈
-  - Host 퀴즈 진행 페이지 풀스택 개발 | [#76](https://github.com/connect-foundation/2019-07/issues/76)
-  - API HTTP 규격 변경 [#73](https://github.com/connect-foundation/2019-07/issues/73)
