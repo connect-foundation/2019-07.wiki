@@ -77,27 +77,26 @@
 
    images/1/test.jpg 파일을 삭제하고 다른 파일을 같은 key로 업로드하면 처음에 업로드한 파일을 마주하게 됩니다.
 
+  ```javascript
+  const rootFolder = 'images/';
+  async function uploadImage(roomId, quizId, filename, buffer) {
+    // create folder
+    const folder = `${rootFolder}${roomId}/${quizId}/`;
+    await S3.putObject({
+      Bucket: bucket,
+      Key: folder,
+    }).promise();
 
-      ```javascript
-      const rootFolder = 'images/';
-      async function uploadImage(roomId, quizId, filename, buffer) {
-        // create folder
-        const folder = `${rootFolder}${roomId}/${quizId}/`;
-        await S3.putObject({
-          Bucket: bucket,
-          Key: folder,
-        }).promise();
-
-        // upload file
-        await S3.putObject({
-          Bucket: bucket,
-          Key: `${folder}${filename}`,
-          Body: buffer,
-          ACL: 'public-read',
-          // ACL을 지우면 전체공개가 되지 않습니다.
-        }).promise();
-      }
-      ```
+    // upload file
+    await S3.putObject({
+      Bucket: bucket,
+      Key: `${folder}${filename}`,
+      Body: buffer,
+      ACL: 'public-read',
+      // ACL을 지우면 전체공개가 되지 않습니다.
+    }).promise();
+  }
+  ```
 
 ### 폴더 삭제
 
@@ -139,117 +138,116 @@
 
   - 실제로 사용하는 폴더 삭제 method
        
-        ```javascript
-        const rootFolder = 'images/';
-        async function deleteQuizsetFolder(roomId) {
-          const folder = `${rootFolder}${roomId}/`;
-          emptyS3Directory(folder);
-        }
+    ```javascript
+    const rootFolder = 'images/';
+    async function deleteQuizsetFolder(roomId) {
+      const folder = `${rootFolder}${roomId}/`;
+      emptyS3Directory(folder);
+    }
 
-        async function deleteQuizFolder(roomId, quizId) {
-          const folder = `${rootFolder}${roomId}/${quizId}/`;
-          emptyS3Directory(folder);
-        }
-        ```
+    async function deleteQuizFolder(roomId, quizId) {
+      const folder = `${rootFolder}${roomId}/${quizId}/`;
+      emptyS3Directory(folder);
+    }
+    ```
 
 ###  exports
 
-    ```javascript
-    module.exports = {
-      uploadImage,
-      deleteQuizsetFolder,
-      deleteQuizFolder,
-    };
-    ```
+```javascript
+module.exports = {
+  uploadImage,
+  deleteQuizsetFolder,
+  deleteQuizFolder,
+};
+```
 
 ###  프론트에서 파일 전송
 
-    파일을 전송하기 위해서는 FormData에 파일을 넣어서 보내야합니다.
+파일을 전송하기 위해서는 FormData에 파일을 넣어서 보내야합니다.
 
-        ```javascript
-        const formData = new FormData();
-        formData.append('file', file);
+```javascript
+const formData = new FormData();
+formData.append('file', file);
+```
 
-        ```
+파일뿐만 아니라 다른 정보도 FormData에 넣어서 보낼 수 있습니다.
 
-    파일뿐만 아니라 다른 정보도 FormData에 넣어서 보낼 수 있습니다.
+```javascript
+Object.keys(refinedQuiz).forEach(key => {
+  formData.append(key, refinedQuiz[key]);
+});
+```
 
-        ```javascript
-        Object.keys(refinedQuiz).forEach(key => {
-          formData.append(key, refinedQuiz[key]);
-        });
-        ```
+fetch를 할 때 json 형태로 보내거나 header를 설정하면 안보내졌습니다.
 
-    fetch를 할 때 json 형태로 보내거나 header를 설정하면 안보내졌습니다.
+```javascript
+async function fetchForm({ data, method }) {
+  const url = "/edit/quiz";
+  const response = await fetch(url, {
+    method,
+    body: data,
+  });
+  const responseJson = await response.json();
+  return responseJson;
+}
 
-    ```javascript
-    async function fetchForm({ data, method }) {
-      const url = "/edit/quiz";
-      const response = await fetch(url, {
-        method,
-        body: data,
-      });
-      const responseJson = await response.json();
-      return responseJson;
-    }
+async function createQuiz(formData) {
+  const response = await fetchForm({
+    data: formData,
+    method: "POST",
+  });
+  return response;
+}
 
-    async function createQuiz(formData) {
-      const response = await fetchForm({
-        data: formData,
-        method: "POST",
-      });
-      return response;
-    }
-
-    async function updateQuiz(formData) {
-      const response = await fetchForm({
-        data: formData,
-        method: "PUT",
-      });
-      return response;
-    }
-    ```
+async function updateQuiz(formData) {
+  const response = await fetchForm({
+    data: formData,
+    method: "PUT",
+  });
+  return response;
+}
+```
 
 ###  서버에서 req 정보 사용
 
-    파일은 req.file 또는 req.files에 저장됩니다.
+파일은 req.file 또는 req.files에 저장됩니다.
 
-    나머지 정보는 req.body에 저장됩니다.
+나머지 정보는 req.body에 저장됩니다.
 
-    파일이 있을 때만 오브젝트 스토리지에 저장하였습니다.
+파일이 있을 때만 오브젝트 스토리지에 저장하였습니다.
 
-    ```javascript
-    const express = require("express");
-    const multer = require("multer");
+```javascript
+const express = require("express");
+const multer = require("multer");
 
-    const upload = multer();
-    const router = express.Router();
+const upload = multer();
+const router = express.Router();
 
-    const dbManager = require("../../models/database/dbManager");
-    const objectStorage = require("../../objectStorage");
+const dbManager = require("../../models/database/dbManager");
+const objectStorage = require("../../objectStorage");
 
-    router.put("/quiz", upload.single("file"), async (req, res) => {
-      const { roomId, id, title, quizOrder, score, timeLimit } = req.body;
-      const { file } = req;
-      const { isError } = await dbManager.quiz.updateQuiz({
-        id,
-        title,
-        quizOrder,
-        score,
-        timeLimit,
-      });
-      const isSuccess = isError === undefined;
-      if (file !== undefined) {
-        const { buffer, originalname } = file;
-        await objectStorage.uploadImage(roomId, id, originalname, buffer);
-        const newImagePath = getImagePath(roomId, id, originalname);
-        await dbManager.quiz.updateImagePath(id, newImagePath);
-      }
-      res.json({
-        isSuccess,
-      });
-    });
-    ```
+router.put("/quiz", upload.single("file"), async (req, res) => {
+  const { roomId, id, title, quizOrder, score, timeLimit } = req.body;
+  const { file } = req;
+  const { isError } = await dbManager.quiz.updateQuiz({
+    id,
+    title,
+    quizOrder,
+    score,
+    timeLimit,
+  });
+  const isSuccess = isError === undefined;
+  if (file !== undefined) {
+    const { buffer, originalname } = file;
+    await objectStorage.uploadImage(roomId, id, originalname, buffer);
+    const newImagePath = getImagePath(roomId, id, originalname);
+    await dbManager.quiz.updateImagePath(id, newImagePath);
+  }
+  res.json({
+    isSuccess,
+  });
+});
+```
 
 ## 마치며
 
