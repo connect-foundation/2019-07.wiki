@@ -21,6 +21,7 @@
   - [CSS-3D](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-CSS-3D)
   - [우리의 gitflow](https://github.com/connect-foundation/2019-07/wiki/our-github-flow)
   - [express-validator](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator)
+  - [Ncloud Object Storage 학습기](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5DNcloud-Object-Stroage-%ED%95%99%EC%8A%B5%EA%B8%B0)
 - 팀 규칙
   - [생활 룰](https://github.com/connect-foundation/2019-07/wiki/living-rule)
   - [커밋 룰](https://github.com/connect-foundation/2019-07/wiki/commit-convention)
