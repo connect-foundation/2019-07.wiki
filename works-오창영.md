@@ -2,6 +2,7 @@
 
 ## 간단 소개
   > 풀스택 개발자가 아닌, 백엔드도 잘 하는 프론트엔드 개발자가 되고 싶습니다.
+
   > CSS를 재밌어합니다.  
 
 ## Front-End
@@ -14,6 +15,9 @@
   
   ### 퀴즈 편집 페이지
   ![editPage](https://user-images.githubusercontent.com/34512577/70858726-a97ffe00-1f4a-11ea-876c-c7905587f0f6.gif)
+
+  ### 유효하지 않은 접근을 하면 나오는 페이지(404)
+  ![gameover](https://user-images.githubusercontent.com/34512577/70858924-39737700-1f4e-11ea-8da3-3d4466fd19f3.gif)
   
   ### 입체감있는 버튼
   
