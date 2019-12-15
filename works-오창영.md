@@ -34,6 +34,9 @@
   ### 입체감 있는 문
   ![door](https://user-images.githubusercontent.com/34512577/70858689-f6170980-1f49-11ea-9f5d-4bec4502784d.gif)
   
+  ### camelCase <-> snake_case 전환하는 method 구현
+  javascript에서 camelCase를 사용하고 database에서는 snake_case를 사용하기 때문에, case를 쉽게 전환할 수 있는 caseChanger method를 구현하였습니다.
+
 ## Back-End
   퀴즈 편집 페이지에 필요한 백엔드를 맡아서 구현하였습니다.
   
