@@ -20,13 +20,31 @@
 ---
 
 # 이수정 in Pickyforky
+## 🐱‍🏍6주차
+> ### 2019.12/09 ~ 2019.12/13  
+> 
+> 6주차는 서비스를 위한 프로젝트의 버전 1.0을 완성하기 위해 핵심 기능들에 대한 마무리 작업이 이뤄졌습니다. 
+>
+> 원활한 게임 진행을 위해 Host의 게임 진행 상황에 따른 예외처리, Host가 관리하는 방을 삭제하는 기능을 맡아 구현하였으며, 
+기존 인메모리 DB는 배열형태로 구현되어 검색의 시간 복잡도가 높은 이슈가 있어 인메모리 DB 구조에 대한 리팩토링을 진행했습니다. 맡은 개발을 완료한 이후 남은 작업을 도와 방 상세 페이지에서 퀴즈 데이터를 출력하는 기능을 추가로 구현하였습니다. 
+- 프로젝트 파비콘 변경 [#203](https://github.com/connect-foundation/2019-07/pull/203)
+- 개발 사항 | 관련 이슈
+  - 인메모리 DB 구조 변경 [#169](https://github.com/connect-foundation/2019-07/issues/169) [#163](https://github.com/connect-foundation/2019-07/issues/163) [#129](https://github.com/connect-foundation/2019-07/issues/129)
+  - 방 상세 페이지 프론트엔드 구현 [#79](https://github.com/connect-foundation/2019-07/issues/79) [#35](https://github.com/connect-foundation/2019-07/issues/35)
+  - Host 게임 진행 페이지 UX 기능 추가 [#176](https://github.com/connect-foundation/2019-07/issues/176)
+  - 방 선택 페이지 방 삭제 기능 추가 및 입력값 유효성 검사 [#34](https://github.com/connect-foundation/2019-07/issues/34) [#33](https://github.com/connect-foundation/2019-07/issues/33) [#162](https://github.com/connect-foundation/2019-07/issues/162)
+  - 기타 의견 반영
+    - Host 페이지 왼쪽 상단 현재 문제/총 문제 수 크기가 너무 작아요 [#154](https://github.com/connect-foundation/2019-07/issues/154)
+    - Host 게임 진행과 Player 게임 진행이 동일해서 문제를 풀 수 있는 줄 알았어요 [#177](https://github.com/connect-foundation/2019-07/issues/177)
+    - 2글자 닉네임, 자음/모음만도 입력 가능하게 해주세요 [#149](https://github.com/connect-foundation/2019-07/issues/149)
+
 ## 🐱‍🏍5주차
 > ### 2019.12/02 ~ 2019.12/06  
 > 
 > 이번 5주차엔 다시 PM 역할을 맡았습니다. 이번에 가장 신경썼던 부분은 issue들의 관리였습니다. 프로젝트 내에 중복된 내용이 담기거나, 이미 끝났지만 닫혀있지 않은 issue 등이 많아 작업량을 파악하기 쉽지 않았습니다. 그래서 이번에는 개발되지 않은 기능은 무엇인지 파악하고, 끝난 기능은 무엇인지 파악하기 위해 issue 관리에 노력했습니다. 
 > 
 > 5주차에는 그동안 구현한 기능들의 원활한 동작을 위해 방 상세 페이지와 방 선택 페이지를 백엔드와 연동하고, 공용 컴포넌트들의 버그 수정 및 도입을 맡아 진행했습니다.
-> 작업이 예상보다 빨리 끝나게 되어, 발견되었던 버그들과 지난 주차에 개발했던 Host 퀴즈 진행 페이지의 결과 페이지 연동을 맡아 추가 개발하였습니다. 
+> 작업이 예상보다 빨리 끝나게 되어, 발견되었던 버그들과 지난 주차에 개발했던 Host 게임 진행 페이지의 결과 페이지 연동을 맡아 추가 개발하였습니다. 
 
 - 5주차 **PM** (Project Manager, PR Merge Manager)담당 | [5주차 스프린트 프로젝트 보기](https://github.com/connect-foundation/2019-07/projects/4)
 - 5주차 README 작성 [#144](https://github.com/connect-foundation/2019-07/pull/144)
