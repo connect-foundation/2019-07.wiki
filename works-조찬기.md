@@ -166,3 +166,38 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 ### refactoring
 
 하드코딩 되어 있는 부분 constant로 뺄 수 있도록 관리
+
+
+## week6
+
+> player 게임 진행 페이지의 디자인을 개선 했습니다.
+> 게임 진행에 관한 API를 통합해 호출 횟수를 줄였습니다.
+> 버그데이에 발견한 버그와 사용자들의 의견을 종합해 Player 페이지를 개선했습니다.
+
+![이미지추가](https://user-images.githubusercontent.com/38618187/70766817-523f2980-1da2-11ea-9bac-6269f0686e14.PNG)
+
+### etc
+
+네이버 아이디로 로그인 검수 (통과)
+
+### front
+
+Player 퀴즈 페이지 이미지 추가
+모바일 페이지를 고려한 디자인 수정
+게임 중간 퇴장시 생기는 오류 해결
+Player Result 페이지에서 Prompt, event 제거
+FlexibleInput에서 한글을입력할 때 생기는 오류 제거
+
+### back
+
+퀴즈세트 객체 생성 부분 리펙토링 (타이틀이 같은 경우에 대한 처리)
+Player 퀴즈 진행 API 통합 (API 호출 횟수 감소)
+
+### database
+
+예약어와 겹치는 칼럼명 변경, dbManager 객체의 해당 부분 수정
+네이버 아이디로 로그인 기능을 위한 USER 테이블 변경
+
+### refactoring
+
+react propTypes waring 해결
