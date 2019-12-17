@@ -75,10 +75,11 @@
   - API HTTP Request Method 변경 [#73](https://github.com/connect-foundation/2019-07/issues/73)
 
 ### 🐱‍🏍3주차
+![3주차](https://user-images.githubusercontent.com/42017052/70958006-406bc800-20bb-11ea-888b-17c6962b0951.gif)
 > ### 2019.11/18 ~ 2019.11/22  
 > 3주차부터는 본격적인 개인 작업이 시작되었습니다.  
 >
-> 2주차에 담당했었던 **소켓 통신 작업을 확장해 기능을 업데이트** 했고, 퀴즈 대기실 페이지를 접속하기 전, 관리자가 접속하게 될 페이지인 **[방 상세 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_347)에 대한 프론트엔드 작업**을 담당하게 되었습니다.  
+> 2주차에 담당했었던 **소켓 통신 작업을 확장해 유저의 입력에 따라 방이 나뉘도록** 했고, 퀴즈 대기실 페이지를 접속하기 전, 관리자가 접속하게 될 페이지인 **[방 상세 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_347)에 대한 프론트엔드 작업**을 담당하게 되었습니다.  
 > 
 > <details><summary>3주차 데모 시나리오</summary>
 >
@@ -92,9 +93,10 @@
   - 2주차 Host Page에 대한 사양 업데이트 반영 | [#3](https://github.com/connect-foundation/2019-07/issues/3)
 
 ### 🐱‍🏍2주차
+![2주차](https://user-images.githubusercontent.com/42017052/70957479-917abc80-20b9-11ea-8fa1-b82bb85e669a.gif)
 > ### 2019.11/11 ~ 2019.11/15  
 > 2주차에는 각자의 코드 스타일을 맞춰가기 위해 페어 프로그래밍으로 개발이 진행되었습니다.  
-> 짝코더 [오창영](https://github.com/ocy1011)님과 함께 [게임 대기실 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_441) 구현과 소켓 통신 구현 페어 프로그래밍을 진행했어요!  
+> 짝코더 [오창영](https://github.com/ocy1011)님과 함께 **[게임 대기실 페이지](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit#slide=id.g70ad3d6028_0_441) 구현과 소켓 통신 구현 페어 프로그래밍**을 진행했어요!  
 > 
 > 저희 팀은 일주일마다 PM역할을 돌아가면서 맡기로 했는데, 첫 주차인 **2주차 PM**은 제가 맡게 되었습니다. GitHub 프로젝트를 통해 스프린트를 관리하고, GitHub의 다양한 기능들을 활용해 **프로젝트를 최대한 시각화 해보기 위해 노력**해봤습니다. 
 > 
