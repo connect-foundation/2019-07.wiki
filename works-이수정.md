@@ -23,6 +23,8 @@
 ## 주차별 소개
 > 각 주차별로 제가 무엇을 했는지 최근 순으로 소개합니다. 
 ### 🐱‍🏍6주차
+<img src='https://user-images.githubusercontent.com/42017052/70970007-ab7bc580-20e0-11ea-8fe5-88a70daaab42.gif' height='300px' /><img src='https://user-images.githubusercontent.com/42017052/70976235-f43a7b00-20ee-11ea-8e19-c38c6b73b281.gif' height='300px' />
+
 > ### 2019.12/09 ~ 2019.12/13  
 > 
 > 6주차는 서비스를 위한 프로젝트의 버전 1.0을 완성하기 위해 핵심 기능들에 대한 마무리 작업이 이뤄졌습니다. 
@@ -41,6 +43,8 @@
     - 2글자 닉네임, 자음/모음만도 입력 가능하게 해주세요 [#149](https://github.com/connect-foundation/2019-07/issues/149)
 
 ### 🐱‍🏍5주차
+<img src='https://user-images.githubusercontent.com/42017052/70972765-7aeb5a00-20e7-11ea-9eac-d630067b223f.gif' width='300px' /> <img src='https://user-images.githubusercontent.com/42017052/70976498-64e19780-20ef-11ea-9605-a5c3e0c0b7b0.gif' width='300px' />
+
 > ### 2019.12/02 ~ 2019.12/06  
 > 
 > 이번 **5주차엔 다시 PM 역할**을 맡았습니다. 이번에 **가장 신경썼던 부분은 issue들의 관리**였습니다. 프로젝트 내에 중복된 내용이 담기거나, 이미 끝났지만 닫혀있지 않은 issue 등이 많아 작업량을 파악하기 쉽지 않았습니다. 그래서 이번에는 개발되지 않은 기능은 무엇인지 파악하고, 끝난 기능은 무엇인지 파악하기 위해 issue 관리에 노력했습니다. 
