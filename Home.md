@@ -15,6 +15,58 @@
 - [화면 기획서 v1.0](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit?usp=drive_web&ouid=105230592187754675763) / [[이전 버전 보기]](https://drive.google.com/drive/u/0/folders/1QEFWUs1YF1zihaidV32dVtPSE3uGPqpl)  
 - [feature list ver.spread sheet](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit#gid=1152185733)
 
+## 팀원소개
+
+<table>
+  <tr>
+  <td align="center">
+  <sub>
+    움직이는게 좋은 CSS 마스터
+  </sub>
+  </td>
+  <td align="center">
+  <sub>
+    뭐든 정리하고 싶은 정리러
+  </sub>
+  </td>
+  <td align="center">
+  <sub>
+    133% 작업률을 달성하고있는
+  </sub>
+  </td>
+  <td align="center">
+  <sub>
+    사라진
+  </sub>
+  </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/ocy1011"><img src="https://avatars2.githubusercontent.com/u/34512577?s=460&v=4" width="100px;" alt="ocy1011"/><br /><sub><b>오창영</b></sub></a><br /></td>
+    <td align="center"><a href="https://github.com/2ssue"><img src="https://avatars3.githubusercontent.com/u/42017052?s=460&v=4" width="100px;" alt="2ssue"/><br /><sub><b>이수정</b></sub></a><br /></td>
+    <td align="center"><a href="https://github.com/changicho"><img src="https://avatars1.githubusercontent.com/u/38618187?s=460&v=4" width="100px;" alt="changicho"/><br /><sub><b>조찬기</b></sub></a><br /></td>
+    <td align="center"><a href="https://github.com/leecoders"><img src="https://avatars0.githubusercontent.com/u/47619140?s=460&v=4" width="70px;" alt="leecoders"/><br /><sub><b>이재민</b></sub></a><br /></td>
+  </tr>
+    <tr>
+  <td align="center">
+    <sub>
+    <a href="https://github.com/connect-foundation/2019-07/wiki/works-%EC%98%A4%EC%B0%BD%EC%98%81">피키포키의 오창영 소개서</a></sub>
+  </td>
+  <td align="center">
+    <sub>
+    <a href="https://github.com/connect-foundation/2019-07/wiki/works-%EC%9D%B4%EC%88%98%EC%A0%95">피키포키의 이수정 소개서</a>
+    </sub>
+  </td>
+  <td align="center">
+    <sub>
+    <a href="https://github.com/connect-foundation/2019-07/wiki/works-%EC%A1%B0%EC%B0%AC%EA%B8%B0">피키포키의 조찬기 소개서</a></sub>
+  </td>
+  <td align="center">
+    <a href="https://github.com/connect-foundation/2019-07/wiki/works-%EC%9D%B4%EC%9E%AC%EB%AF%BC">...👻</a>
+  </td>
+  </tr>
+</table>
+
+
 ## 기술 공유
 프로젝트를 진행하며 공유하고 싶은 내용들👻
 - [우리의 gitflow](https://github.com/connect-foundation/2019-07/wiki/our-github-flow)
