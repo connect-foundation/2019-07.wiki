@@ -20,19 +20,13 @@
 - [우리의 gitflow](https://github.com/connect-foundation/2019-07/wiki/our-github-flow)
 - [CSS-3D](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-CSS-3D)
 - [express-validator로 간단하게 유효성 검사하기](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator)
+- [Ncloud Object Storage 학습기](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5DNcloud-Object-Stroage-%ED%95%99%EC%8A%B5%EA%B8%B0)
 
 ## 스프린트 기록
 ### 데일리 스크럼
-피키포키 개발자의 하루하루 난투 기록..입니다😤
-<details><summary>데일리 스크럼 규칙 및 스크럼 보기</summary>  
+피키포키 개발자의 하루하루 난투 기록..입니다😤 스크럼은 우측 사이드바에서 확인하실 수 있습니다 :)
+<details><summary>데일리 스크럼 규칙 보기</summary>  
 
-[1주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-
-[2주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-[3주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-[4주차 데일리 스크럼](https://github.com/connect-foundation/2019-07/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 #### 부캠 규칙
 - 스크럼은 **최대 15분을 넘기지 않도록** 하고, 매일 10:30까지 프로젝트 저장소의 Wiki에 작성한다.  
 - 스크럼에 참여하기 전 나의 **어제 한 일, 오늘 할 일, 이슈를 정리**한다.  
