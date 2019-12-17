@@ -12,7 +12,7 @@
 > 피키포키로 더 나은 학습 경험을 제공하세요 😊  
 
 - [아이디어 기획서](https://github.com/connect-foundation/2019-07/wiki/아이디어-기획서)  
-- [화면 기획서 v1.0](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit?usp=drive_web&ouid=105230592187754675763)  [[이전 버전 보기]](https://drive.google.com/drive/u/0/folders/1QEFWUs1YF1zihaidV32dVtPSE3uGPqpl)  
+- [화면 기획서 v1.0](https://docs.google.com/presentation/d/1mPYiVMkn9a3Gqt78il4UL30m3Dvn9ZfY0PZVU2IoErE/edit?usp=drive_web&ouid=105230592187754675763) / [[이전 버전 보기]](https://drive.google.com/drive/u/0/folders/1QEFWUs1YF1zihaidV32dVtPSE3uGPqpl)  
 - [feature list ver.spread sheet](https://docs.google.com/spreadsheets/d/1USHyaDDoKDALaqiZaEucqYAIJZJNthRX_b3u82s8lQk/edit#gid=1152185733)
 
 ## 기술 공유
