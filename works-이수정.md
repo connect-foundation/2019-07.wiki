@@ -69,6 +69,7 @@
 > <details><summary>4주차 데모 시나리오</summary>
 >
 > Host가 방 리스트 페이지에서 방을 선택하면 방 선택화면으로 이동하고, 퀴즈 대기실에서 퀴즈를 시작하면 방에 저장된 퀴즈가 시작된다. 각 퀴즈의 끝에는 문제의 결과를 출력하고, Host가 다음 퀴즈 버튼을 누르면 다음 퀴즈가 시작된다. 모든 퀴즈가 종료되면 최종 스코어 보드를 출력한다.
+> _특이사항: 퀴즈 진행은 DB에서 호출하지 않고 인메모리로 불러왔다고 가정한 뒤 더미 데이터로 진행한다_
 > </details>
 - [express-validator](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator) 기술 공유 문서 작성
 - 개발 사항 | 관련 이슈
