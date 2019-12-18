@@ -1,4 +1,4 @@
-# 제가 맡았던 기능들
+## Who am I?
 
 <a href="https://github.com/changicho">
   <img src="https://avatars1.githubusercontent.com/u/38618187?s=460&v=4" width="300px;" alt="changicho" style="border-radius: 300px;"/>
@@ -9,9 +9,14 @@
 
 <br>
 
+
+
 ---
 
-## week1
+## What I did in '피키포키'
+
+
+### week1
 
 > 1주는 개발 작업이 따로 이루어 지지 않았습니다.
 
@@ -34,7 +39,7 @@ commit의 단위가 atomic 해야 코드리뷰 시 보기 편할 것이고, comm
 
 ---
 
-## week2
+### week2
 
 > API 작성 양식을 정하고, 메인페이지 부분의 view와 API를 담당했습니다.
 
@@ -42,12 +47,12 @@ commit의 단위가 atomic 해야 코드리뷰 시 보기 편할 것이고, comm
 
 <img src="https://user-images.githubusercontent.com/38618187/69394684-132c3400-0d20-11ea-84e1-d6becf2f612e.PNG" width="300px;">
 
-### front
+**front**
 
 1. 방 번호 입력 페이지 제작
 2. 닉네임 입력 페이지 제작
 
-### back
+**back**
 
 1. 방 번호 검사 API 제작
 2. 닉네임 검사 API 제작
@@ -104,7 +109,7 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 
 ---
 
-## week3
+### week3
 
 > 네이버 oauth 로그인 기능을 담당했습니다.
 > 팀의 대문인 README 문서를 작성했습니다.
@@ -113,12 +118,12 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 
 <img src="https://user-images.githubusercontent.com/38618187/69397384-5212b780-0d29-11ea-8c40-f0772fd983f1.PNG" width="300px;">
 
-### front
+**front**
 
 1. 네이버로 로그인 페이지 제작
 2. 네이버로 로그인 후 프로필 API에서 정보를 가져오는 빈 페이지 추가
 
-### back
+**back**
 
 1. 네이버 로그인 후 가져온 access_token으로 프로필 API를 호출하는 API 추가
 
@@ -133,7 +138,7 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 이미 로그인 되어 있으면 로그인 과정없이 넘어가도록 했습니다.
 
 
-## week4 & week5
+### week4 & week5
 
 > player 게임 진행 페이지를 제작했습니다. (week4 & week5)
 > 게임 진행 관련 API들을 제작했습니다. (week4 & week5)
@@ -147,11 +152,11 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 <img src="https://user-images.githubusercontent.com/38618187/70302831-5e2a6900-1841-11ea-8fcc-acf413d87e58.PNG" width="300px;">
 <img src="https://user-images.githubusercontent.com/38618187/70302833-5f5b9600-1841-11ea-8abd-985ec09f186f.PNG" width="300px;">
 
-### front
+**front**
 
 1. player 게임 진행 페이지 (대기, 퀴즈 진행, 퀴즈에서 정답 선택, 정답 확인, 결과)
 
-### back
+**back**
 
 1. 데이터베이스 서버 생성 및 관리
 2. 데이터베이스 접근을 관리하고 쿼리를 실행시키는 dbManager 생성
@@ -159,16 +164,16 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 	- player들의 선택한 항목의 수를 count 하는 API
 	- player 각각의 선택에 대한 정답을 확인해주고 정답을 갱신하는 API
 
-### infra
+**infra**
 
 모놀리식 구조를 3 계층 아키텍처로 변경.
 
-### refactoring
+**refactoring**
 
 하드코딩 되어 있는 부분 constant로 뺄 수 있도록 관리
 
 
-## week6
+### week6
 
 > player 게임 진행 페이지의 디자인을 개선 했습니다.
 > 게임 진행에 관한 API를 통합해 호출 횟수를 줄였습니다.
@@ -176,11 +181,11 @@ API 호출 시 req.body의 key가 존재하는지 검사하는 safe guard를 구
 
 ![이미지추가](https://user-images.githubusercontent.com/38618187/70766817-523f2980-1da2-11ea-9bac-6269f0686e14.PNG)
 
-### etc
+**etc**
 
 네이버 아이디로 로그인 검수 (통과)
 
-### front
+**front**
 
 Player 퀴즈 페이지 이미지 추가
 모바일 페이지를 고려한 디자인 수정
@@ -188,16 +193,16 @@ Player 퀴즈 페이지 이미지 추가
 Player Result 페이지에서 Prompt, event 제거
 FlexibleInput에서 한글을입력할 때 생기는 오류 제거
 
-### back
+**back**
 
 퀴즈세트 객체 생성 부분 리펙토링 (타이틀이 같은 경우에 대한 처리)
 Player 퀴즈 진행 API 통합 (API 호출 횟수 감소)
 
-### database
+**database**
 
 예약어와 겹치는 칼럼명 변경, dbManager 객체의 해당 부분 수정
 네이버 아이디로 로그인 기능을 위한 USER 테이블 변경
 
-### refactoring
+**refactoring**
 
 react propTypes waring 해결
