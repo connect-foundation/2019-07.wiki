@@ -14,8 +14,8 @@
 
 ---
 
-📚<a href='https://github.com/connect-foundation/2019-07/wiki'>위키</a>에선 더 다양한 정보들을,<br>
-🗂<a href='https://github.com/connect-foundation/2019-07/projects'>프로젝트</a>에선 개발 과정을,<br>
+📚[위키](https://github.com/connect-foundation/2019-07/wiki)에선 더 다양한 정보들을,  
+🗂[프로젝트](https://github.com/connect-foundation/2019-07/projects)에선 개발 과정을,  
 피키포키의 다양한 모습을 살펴보세요!
 
 ## 목차
