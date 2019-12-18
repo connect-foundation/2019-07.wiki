@@ -2,7 +2,7 @@
 <a href='http://pickyforky.xyz'><img src='https://user-images.githubusercontent.com/42017052/71088620-2aa4f280-21e2-11ea-858d-8230a1565809.gif' /></a></p>
 <p align='middle'><img alt="GitHub tag (latest by date)" src="https://img.shields.io/github/v/tag/connect-foundation/2019-07">  <img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/w/connect-foundation/2019-07"> <a href="https://github.com/connect-foundation/2019-07/wiki"/><img alt="Document" src="https://img.shields.io/badge/document-yes-important"></a> <img alt="npm" src="https://img.shields.io/npm/v/yarn?label=yarn"> <img alt="GitHub top language" src="https://img.shields.io/github/languages/top/connect-foundation/2019-07?color=blueviolet"> <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/connect-foundation/2019-07"> <img alt="GitHub" src="https://img.shields.io/github/license/connect-foundation/2019-07"></p>
 
-<h3 align='middle'><a href='http://pickyforky.xyz'>🏠 http://pickyforky.xyz</a></h3>
+<h1 align='middle'><a href='http://pickyforky.xyz'>🏠 http://pickyforky.xyz</a></h1>
 <p align='middle'>
 <strong>피</strong>키포키는 학습을 도와줄 <u>🙆‍♂️🙅‍♀️실시간 퀴즈 플랫폼</u>이에요.<br>
  <strong>키</strong>즈부터 성인까지 👨‍👨‍👧‍👦 <u>넓은 연령대</u>를 타겟으로 해요.<br>
