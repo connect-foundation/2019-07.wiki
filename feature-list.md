@@ -20,4 +20,4 @@
 
 세부 기능엔 front, back 요구 사항이 하나 이상 들어있다.
 
-![feature_list](https://user-images.githubusercontent.com/42017052/71138145-d33c6c00-224d-11ea-9934-dbd98ff3cb1c.png)
+![image](https://user-images.githubusercontent.com/42017052/71138242-2e6e5e80-224e-11ea-80a0-71103530e53a.png)
