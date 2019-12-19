@@ -2,7 +2,7 @@
 - [Home](https://github.com/connect-foundation/2019-07/wiki/)
 - 기획 및 기능
   - [아이디어 기획서](https://github.com/connect-foundation/2019-07/wiki/아이디어-기획서)
-  - [feature list](https://github.com/connect-foundation/2019-07/wiki/feature-list)
+  - [작업 목록](https://github.com/connect-foundation/2019-07/wiki/%EC%9E%91%EC%97%85-%EB%AA%A9%EB%A1%9D)
   - [데이터베이스 구조](https://github.com/connect-foundation/2019-07/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B5%AC%EC%A1%B0)
 - 스프린트 기록
   - 데일리 스크럼
