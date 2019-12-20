@@ -1,5 +1,9 @@
 # sequence diagram of 피키포키
 
+## 게임 진행
+
+![피키포키-게임 진행](https://user-images.githubusercontent.com/38618187/71227252-e7519d80-2321-11ea-8cf9-f92ce5ad3937.png)
+
 ## 방 만들기
 
 ![피키포키-방 만들기](https://user-images.githubusercontent.com/38618187/71227013-36e39980-2321-11ea-9dda-8d643767b625.png)
