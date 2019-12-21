@@ -8,7 +8,7 @@
 </td>
 <td>
 💬 <br>
-프론트엔드? 백엔드? 그냥 프로그래밍이 재밌고 좋은데요!<br> 함께 일하고 싶은 개발자를 꿈꾸는 이수정입니다.😃<br>
+프론트엔드? 백엔드? 그냥 프로그래밍이 재밌고 좋아요!<br> 함께 일하고 싶은 개발자를 꿈꾸는 이수정입니다.😃<br>
 <br>
 📌 제가 프로젝트에 남긴<a href="https://github.com/connect-foundation/2019-07/commits?author=2ssue"> commit</a>들 이에요<br>
 📌 제가 프로젝트에서 맡은<a href="https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue"> issue와 pr</a>들 이에요 <br> <br>
@@ -25,6 +25,13 @@
 # 이수정 in Pickyforky
 ## 주차별 소개
 > 각 주차별로 제가 무엇을 했는지 최근 순으로 소개합니다. 
+### 🐱‍🏍7주차
+> ### 2019.12/16 ~ 2019.12/20
+> 
+> 버전 1.0에서 발생했던 버그들을 수정하고, 프로젝트 소개를 위한 준비를 진행했습니다.
+
+- [7주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-12-16+created%3A2019-12-17+created%3A2019-12-18+created%3A2019-12-19+created%3A2019-12-20+)
+
 ### 🐱‍🏍6주차
 <img src='https://user-images.githubusercontent.com/42017052/70970007-ab7bc580-20e0-11ea-8fe5-88a70daaab42.gif' height='300px' /><img src='https://user-images.githubusercontent.com/42017052/70976235-f43a7b00-20ee-11ea-8e19-c38c6b73b281.gif' height='300px' />
 
