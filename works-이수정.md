@@ -41,6 +41,7 @@
 >
 > 원활한 게임 진행을 위해 **Host의 게임 진행 상황에 따른 예외처리**, Host가 관리하는 방을 삭제하는 기능을 맡아 구현하였으며, 
 기존 인메모리 DB는 배열형태로 구현되어 검색의 시간 복잡도가 높은 이슈가 있어 **인메모리 DB 구조에 대한 리팩토링**을 진행했습니다. 맡은 개발을 완료한 이후 남은 작업을 도와 방 상세 페이지에서 퀴즈 데이터를 출력하는 기능을 추가로 구현하였습니다. 
+- [6주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-12-09+created%3A2019-12-10+created%3A2019-12-11+created%3A2019-12-12+created%3A2019-12-13+created%3A2019-12-14+created%3A2019-12-15+)
 - 프로젝트 파비콘 변경 [#203](https://github.com/connect-foundation/2019-07/pull/203)
 - 개발 사항 | 관련 이슈
   - 인메모리 DB 구조 변경 [#169](https://github.com/connect-foundation/2019-07/issues/169) [#163](https://github.com/connect-foundation/2019-07/issues/163) [#129](https://github.com/connect-foundation/2019-07/issues/129)
