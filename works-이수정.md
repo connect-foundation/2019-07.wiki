@@ -30,7 +30,7 @@
 > 
 > 버전 1.0에서 발생했던 버그들을 수정하고, 프로젝트 소개를 위한 준비를 진행했습니다.
 
-- [7주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-12-16+created%3A2019-12-17+created%3A2019-12-18+created%3A2019-12-19+created%3A2019-12-20+)
+- [7주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-12-16+created%3A2019-12-17+created%3A2019-12-18+created%3A2019-12-19+created%3A2019-12-20+created%3A2019-12-21+created%3A2019-12-22+)
 
 ### 🐱‍🏍6주차
 <img src='https://user-images.githubusercontent.com/42017052/70970007-ab7bc580-20e0-11ea-8fe5-88a70daaab42.gif' height='300px' /><img src='https://user-images.githubusercontent.com/42017052/70976235-f43a7b00-20ee-11ea-8e19-c38c6b73b281.gif' height='300px' />
@@ -42,8 +42,10 @@
 > 원활한 게임 진행을 위해 **Host의 게임 진행 상황에 따른 예외처리**, Host가 관리하는 방을 삭제하는 기능을 맡아 구현하였으며, 
 기존 인메모리 DB는 배열형태로 구현되어 검색의 시간 복잡도가 높은 이슈가 있어 **인메모리 DB 구조에 대한 리팩토링**을 진행했습니다. 맡은 개발을 완료한 이후 남은 작업을 도와 방 상세 페이지에서 퀴즈 데이터를 출력하는 기능을 추가로 구현하였습니다. 
 - [6주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-12-09+created%3A2019-12-10+created%3A2019-12-11+created%3A2019-12-12+created%3A2019-12-13+created%3A2019-12-14+created%3A2019-12-15+)
-- 프로젝트 파비콘 변경 [#203](https://github.com/connect-foundation/2019-07/pull/203)
-- 개발 사항 | 관련 이슈
+
+<details><summary>개발 사항 | 관련 이슈 펼처보기</summary>
+
+  - 프로젝트 파비콘 변경 [#203](https://github.com/connect-foundation/2019-07/pull/203)
   - 인메모리 DB 구조 변경 [#169](https://github.com/connect-foundation/2019-07/issues/169) [#163](https://github.com/connect-foundation/2019-07/issues/163) [#129](https://github.com/connect-foundation/2019-07/issues/129)
   - 방 상세 페이지 프론트엔드 구현 [#79](https://github.com/connect-foundation/2019-07/issues/79) [#35](https://github.com/connect-foundation/2019-07/issues/35)
   - Host 게임 진행 페이지 UX 기능 추가 [#176](https://github.com/connect-foundation/2019-07/issues/176)
@@ -52,6 +54,7 @@
     - Host 페이지 왼쪽 상단 현재 문제/총 문제 수 크기가 너무 작아요 [#154](https://github.com/connect-foundation/2019-07/issues/154)
     - Host 게임 진행과 Player 게임 진행이 동일해서 문제를 풀 수 있는 줄 알았어요 [#177](https://github.com/connect-foundation/2019-07/issues/177)
     - 2글자 닉네임, 자음/모음만도 입력 가능하게 해주세요 [#149](https://github.com/connect-foundation/2019-07/issues/149)
+</details>
 
 ### 🐱‍🏍5주차
 <img src='https://user-images.githubusercontent.com/42017052/70972765-7aeb5a00-20e7-11ea-9eac-d630067b223f.gif' width='300px' /> <img src='https://user-images.githubusercontent.com/42017052/70976498-64e19780-20ef-11ea-9605-a5c3e0c0b7b0.gif' width='300px' />
@@ -64,8 +67,10 @@
 > 버전 1.0에 가까워지기 시작하면서 기존 주차들보다 작업의 단위가 이전보다 작아져, 추가적인 작업이 이뤄졌습니다. 5주차까지 발견되었던 버그들과 지난 주차에 개발했던 Host 게임 진행 페이지의 결과 페이지 연동을 맡아 추가 개발하며 리팩토링을 진행하였습니다. 
 
 - 5주차 **PM** (Project Manager, PR Merge Manager)담당 | [5주차 스프린트 프로젝트 보기](https://github.com/connect-foundation/2019-07/projects/4)
-- 5주차 README 작성 [#144](https://github.com/connect-foundation/2019-07/pull/144)
-- 개발 사항 | 관련 이슈
+- [5주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-12-02+created%3A2019-12-03+created%3A2019-12-04+created%3A2019-12-05+created%3A2019-12-06+created%3A2019-12-07+created%3A2019-12-08+)
+<details><summary>개발 사항 | 관련 이슈 펼처보기</summary>
+
+  - 5주차 README 작성 [#144](https://github.com/connect-foundation/2019-07/pull/144)
   - 방 선택 페이지 백엔드 구현 [#34](https://github.com/connect-foundation/2019-07/issues/34)
   - 방 상세 페이지 백엔드 구현 [#37](https://github.com/connect-foundation/2019-07/issues/37) 
   - Host 퀴즈 진행 페이지 리팩토링 및 기능 추가 [#136](https://github.com/connect-foundation/2019-07/issues/136)
@@ -75,6 +80,7 @@
     - 404 페이지가 로그인 시 출력되는 버그 [#135](https://github.com/connect-foundation/2019-07/issues/135)
     - Player가 새로고침, 나가기 시에는 leavePlayer가 동작하지 않는 현상 [#70](https://github.com/connect-foundation/2019-07/issues/70)
     - 게임이 끝났을 때, Player 페이지가 메인으로 돌아가지 않는 현상 [#137](https://github.com/connect-foundation/2019-07/issues/137)
+</details>
 
 ### 🐱‍🏍4주차
 ![4주차](https://user-images.githubusercontent.com/42017052/70968337-402ff480-20dc-11ea-9cee-e3a9b692b418.gif)
