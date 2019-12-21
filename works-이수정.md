@@ -31,6 +31,8 @@
 > 버전 1.0에서 발생했던 버그들을 수정하고, 프로젝트 소개를 위한 준비를 진행했습니다.
 
 - [7주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-12-16+created%3A2019-12-17+created%3A2019-12-18+created%3A2019-12-19+created%3A2019-12-20+created%3A2019-12-21+created%3A2019-12-22+)
+- 기술 스택 소개 및 프로젝트 서버 구조도 작성
+- 최종 README 작성
 
 ### 🐱‍🏍6주차
 <img src='https://user-images.githubusercontent.com/42017052/70970007-ab7bc580-20e0-11ea-8fe5-88a70daaab42.gif' height='300px' /><img src='https://user-images.githubusercontent.com/42017052/70976235-f43a7b00-20ee-11ea-8e19-c38c6b73b281.gif' height='300px' />
@@ -92,6 +94,7 @@
 > Host가 방 리스트 페이지에서 방을 선택하면 방 선택화면으로 이동하고, 퀴즈 대기실에서 퀴즈를 시작하면 방에 저장된 퀴즈가 시작된다. 각 퀴즈의 끝에는 문제의 결과를 출력하고, Host가 다음 퀴즈 버튼을 누르면 다음 퀴즈가 시작된다. 모든 퀴즈가 종료되면 최종 스코어 보드를 출력한다.
 > _특이사항: 퀴즈 진행은 DB에서 호출하지 않고 인메모리로 불러왔다고 가정한 뒤 더미 데이터로 진행한다_
 > </details>
+- [4주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-11-25+created%3A2019-11-26+created%3A2019-11-27+created%3A2019-11-28+created%3A2019-11-29+created%3A2019-11-30+created%3A2019-12-01+)
 - [express-validator](https://github.com/connect-foundation/2019-07/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-express-validator) 기술 공유 문서 작성
 - 개발 사항 | 관련 이슈
   - Host 퀴즈 진행 페이지 풀스택 개발 | [#76](https://github.com/connect-foundation/2019-07/issues/76)
@@ -109,6 +112,7 @@
 > 로그인한 사용자만 방을 열 수 있고, Host가 방을 열면 6자리 코드가 생성된다. Player는 입장한 방에 맞게 연결되어 Host의 신호에 따라 퀴즈가 시작된다.  
 > Host가 열지 않은 방에 Player는 들어갈 수 없으며, 그에 따른 경고를 출력. 같은 방에 중복된 닉네임을 검사하고 경고를 출력한다.
 > </details>
+- [3주차 개발 사항 PR 및 ISSUE 보기](https://github.com/connect-foundation/2019-07/issues?utf8=%E2%9C%93&q=assignee%3A2ssue+created%3A2019-11-18+created%3A2019-11-19+created%3A2019-11-20+created%3A2019-11-21+created%3A2019-11-22+created%3A2019-11-23+created%3A2019-11-24+)
 - 개발 사항 | 관련 이슈
   - Host/Player 퀴즈 대기실 소켓 통신 기능 업데이트 | [#32](https://github.com/connect-foundation/2019-07/issues/32)
     - 2주차에 구현했던 소켓 통신을 기반으로, Player가 입력한 방에 맞게 입장이 되도록 소켓 room을 구분지었습니다.
